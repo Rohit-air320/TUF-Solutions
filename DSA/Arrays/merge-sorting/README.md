@@ -1,54 +1,37 @@
-# [1020. Merge Sorting](https://takeuforward.org/practice/dsa/merge-sorting)
+# Merge sorting
 
-![Difficulty: Unspecified](https://img.shields.io/badge/Difficulty-Unspecified-6b7280?style=for-the-badge)
+[Practice problem 1020](https://takeuforward.org/practice/dsa/merge-sorting) · Arrays · Divide and conquer
 
----
+## Goal
 
-## 📝 Problem Statement
+Sort an integer array in non-decreasing order using merge sort. Keep every occurrence of a repeated value.
 
-Given an array of integers, nums,sort the array in non-decreasing order using the **merge sort** algorithm. Return the sorted array.
+- `[7, 4, 1, 5, 3]` → `[1, 3, 4, 5, 7]`
+- `[5, 4, 4, 1, 1]` → `[1, 1, 4, 4, 5]`
 
-A sorted array in non-decreasing order is one in which each element is either greater than or equal to all the elements to its left in the array.
+The input has 1 to 1,000,000 elements, each between −10,000 and 10,000.
 
-### Example 1:
+## How the C++ solution works
 
-**Input:** nums = [7, 4, 1, 5, 3]
+The function `merge` splits the range at its midpoint until each range contains one element. The helper `m` combines two sorted ranges into a temporary vector and copies it back.
 
-**Output:** [1, 3, 4, 5, 7]
+| Stage | Left half | Right half |
+| --- | --- | --- |
+| Split | `[7, 4, 1]` | `[5, 3]` |
+| Sort recursively | `[1, 4, 7]` | `[3, 5]` |
 
-**Explanation:** 1 <= 3 <= 4 <= 5 <= 7.
+For the final merge, compare the first unused values. Take 1, then 3, then 4, then 5. The right half is exhausted, so append 7.
 
-Thus the array is sorted in non-decreasing order.
+**Why it works.** Each half is sorted, so the smallest remaining value must be at the front of one half. Taking the left value on ties preserves the original order of equal elements.
 
-### Example 2:
+## Complexity and edge cases
 
-**Input:** nums = [5, 4, 4, 1, 1]
+- **Time** is O(n log n). Each recursion level merges n elements in total across O(log n) levels.
+- **Auxiliary space** is O(n) for temporary storage plus O(log n) for the call stack.
+- A single element returns immediately. The base case assumes a nonempty array. For empty inputs, use `low >= high`.
 
-**Output:** [1, 1, 4, 4, 5]
+<!-- tuf-sync:solutions -->
+## Saved solutions
 
-**Explanation:** 1 <= 1 <= 4 <= 4 <= 5.
-
-Thus the array is sorted in non-decreasing order.
-
-Still unsure what the problem is asking ?
-
-Let’s go through a few more examples, step by step, to make it clearer.
-
-### Constraints
-
-- 1 <= nums.length <= 10^6
-- -10^4 <= nums[i] <= 10^4
-- nums[i] may contain duplicate values.
-
----
-
-## 💡 Complexity Analysis
-
-- **Time Complexity:** $\mathcal{O}(N)$
-- **Space Complexity:** $\mathcal{O}(1)$
-
----
-
-<p align="center">
-  Generated with ❤️ by <a href="https://github.com/Arora-Sir">Mohit Arora</a> &nbsp;|&nbsp; Practice on <a href="https://takeuforward.org/pricing?affiliate=arorasir">TakeUForward (TUF+)</a> &nbsp;|&nbsp; ⭐ <a href="https://github.com/Arora-Sir/TUFHub">Star TUFHub on GitHub</a>
-</p>
+- [solution.cpp](./solution.cpp)
+<!-- /tuf-sync:solutions -->
