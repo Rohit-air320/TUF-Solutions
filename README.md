@@ -5,11 +5,12 @@ My Take U Forward practice notebook. Open a problem’s notes to review the appr
 <!-- tuf-sync:index -->
 ## Problem index
 
-**3 problems** · **3 solution files**
+**4 problems** · **4 solution files**
 
 | Topic | Problem notes | Code | Practice |
 | --- | --- | --- | --- |
 | Arrays | [Find missing number](./DSA/Arrays/find-missing-number/README.md) | [solution.cpp](./DSA/Arrays/find-missing-number/solution.cpp) | [Solve](https://takeuforward.org/practice/dsa/find-missing-number) |
 | Arrays | [Intersection of two sorted arrays](./DSA/Arrays/intersection-of-two-sorted-arrays/README.md) | [solution.cpp](./DSA/Arrays/intersection-of-two-sorted-arrays/solution.cpp) | [Solve](https://takeuforward.org/practice/dsa/intersection-of-two-sorted-arrays) |
 | Arrays | [Merge sorting](./DSA/Arrays/merge-sorting/README.md) | [solution.cpp](./DSA/Arrays/merge-sorting/solution.cpp) | [Solve](https://takeuforward.org/practice/dsa/merge-sorting) |
+| Other | [Maximum consecutive ones](./DSA/Other/maximum-consecutive-ones/README.md) | [solution.cpp](./DSA/Other/maximum-consecutive-ones/solution.cpp) | [Solve](https://takeuforward.org/practice/dsa/maximum-consecutive-ones) |
 <!-- /tuf-sync:index -->
