@@ -107,6 +107,7 @@
       "practice": "https://takeuforward.org/practice/dsa/majority-element-ii",
       "files": [
         "0119-majority-element-ii-2.cpp",
+        "0119-majority-element-ii-3.cpp",
         "0119-majority-element-ii.cpp"
       ]
     },
