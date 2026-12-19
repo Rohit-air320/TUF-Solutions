@@ -1,15 +1,34 @@
-# 1020. Merge sorting
+<h2><a href="https://takeuforward.org/practice/dsa/merge-sorting">1020. Merge Sorting</a></h2>
 
-[Practice problem 1020](https://takeuforward.org/practice/dsa/merge-sorting) · Arrays · Divide and conquer
+<h3>Medium (estimated)</h3>
 
-## Goal
+<hr>
 
-Sort an integer array in non-decreasing order using merge sort. Keep every occurrence of a repeated value.
+<p>Sort an integer array in non-decreasing order using merge sort. Keep every occurrence of a repeated value.</p>
 
-- `[7, 4, 1, 5, 3]` → `[1, 3, 4, 5, 7]`
-- `[5, 4, 4, 1, 1]` → `[1, 1, 4, 4, 5]`
+<p><strong>Example 1:</strong></p>
 
-The input has 1 to 1,000,000 elements, each between −10,000 and 10,000.
+<p><strong>Input:</strong> <code>nums = [7, 4, 1, 5, 3]</code></p>
+
+<p><strong>Output:</strong> <code>[1, 3, 4, 5, 7]</code></p>
+
+<p><strong>Explanation:</strong> The values are returned in ascending order.</p>
+
+<p><strong>Example 2:</strong></p>
+
+<p><strong>Input:</strong> <code>nums = [5, 4, 4, 1, 1]</code></p>
+
+<p><strong>Output:</strong> <code>[1, 1, 4, 4, 5]</code></p>
+
+<p><strong>Explanation:</strong> Both copies of 1 and both copies of 4 are retained.</p>
+
+<p><strong>Constraints:</strong></p>
+
+<ul>
+<li><code>1 &lt;= nums.length &lt;= 10^6</code></li>
+<li><code>-10^4 &lt;= nums[i] &lt;= 10^4</code></li>
+<li><code>Duplicates are allowed.</code></li>
+</ul>
 
 ## How the C++ solution works
 

@@ -1,15 +1,33 @@
-# 50. Best time to buy and sell stock
+<h2><a href="https://takeuforward.org/practice/dsa/best-time-to-buy-and-sell-stock">50. Best Time to Buy and Sell Stock</a></h2>
 
-[Practice on Take U Forward](https://takeuforward.org/practice/dsa/best-time-to-buy-and-sell-stock)
+<h3>Easy (estimated)</h3>
 
-## Problem
+<hr>
 
-> Given an array arr of n integers, where arr\[i\] represents price of the stock on the ith day. Determine the maximum profit achievable by buying and selling the stock at most once. 
-> The stock should be purchased before selling it, and both actions cannot occur on the same day.
-> Example 1:
-> Input: arr = \[10, 7, 5, 8, 11, 9\]
-> Output: 6
-> Explanation: Buy on day 3 (price = 5) and sell on day 5 (price = 11), profit = 11 - 5 = 6.
+<p>Each value <code>arr[i]</code> is the stock price on day <code>i</code>. Find the maximum profit from buying once and selling on a later day. Return zero if no trade is profitable.</p>
+
+<p><strong>Example 1:</strong></p>
+
+<p><strong>Input:</strong> <code>arr = [10, 7, 5, 8, 11, 9]</code></p>
+
+<p><strong>Output:</strong> <code>6</code></p>
+
+<p><strong>Explanation:</strong> Buy on day 3 (price = 5) and sell on day 5 (price = 11), profit = 11 - 5 = 6.</p>
+
+<p><strong>Example 2:</strong></p>
+
+<p><strong>Input:</strong> <code>arr = [9, 7, 4, 2]</code></p>
+
+<p><strong>Output:</strong> <code>0</code></p>
+
+<p><strong>Explanation:</strong> Prices only fall, so skipping the trade gives the best result.</p>
+
+<p><strong>Constraints:</strong></p>
+
+<ul>
+<li><code>At most one transaction is allowed.</code></li>
+<li><code>The purchase must precede the sale.</code></li>
+</ul>
 
 <!-- tuf-sync:solutions -->
 ## Saved solutions

@@ -1,16 +1,32 @@
-# 213. Maximum consecutive ones
+<h2><a href="https://takeuforward.org/practice/dsa/maximum-consecutive-ones">213. Maximum Consecutive Ones</a></h2>
 
-[Practice on Take U Forward](https://takeuforward.org/practice/dsa/maximum-consecutive-ones)
+<h3>Easy (estimated)</h3>
 
-## Problem
+<hr>
 
-> Given a binary array nums, return the maximum number of consecutive 1s in the array.
-> A binary array is an array that contains only 0s and 1s.
-> Example 1:
-> Input: nums = \[1, 1, 0, 0, 1, 1, 1, 0\]
-> Output: 3
-> Explanation: 
-> The maximum consecutive 1s are present from index 4 to index 6, amounting to 3 1s
+<p>Return the length of the longest uninterrupted run of ones in the binary array <code>nums</code>.</p>
+
+<p><strong>Example 1:</strong></p>
+
+<p><strong>Input:</strong> <code>nums = [1, 1, 0, 0, 1, 1, 1, 0]</code></p>
+
+<p><strong>Output:</strong> <code>3</code></p>
+
+<p><strong>Explanation:</strong> The maximum consecutive 1s are present from index 4 to index 6, amounting to 3 1s</p>
+
+<p><strong>Example 2:</strong></p>
+
+<p><strong>Input:</strong> <code>nums = [0, 0, 0]</code></p>
+
+<p><strong>Output:</strong> <code>0</code></p>
+
+<p><strong>Explanation:</strong> There is no run of ones.</p>
+
+<p><strong>Constraints:</strong></p>
+
+<ul>
+<li><code>Each element is either 0 or 1.</code></li>
+</ul>
 
 <!-- tuf-sync:solutions -->
 ## Saved solutions

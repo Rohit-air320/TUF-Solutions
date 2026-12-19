@@ -1,16 +1,33 @@
-# 1. Two sum
+<h2><a href="https://takeuforward.org/practice/dsa/two-sum">1. Two Sum</a></h2>
 
-[Practice on Take U Forward](https://takeuforward.org/practice/dsa/two-sum)
+<h3>Easy (estimated)</h3>
 
-## Problem
+<hr>
 
-> Given an array of integers nums and an integer target. Return the indices(0 - indexed) of two elements in nums such that they add up to target.
-> Each input will have exactly one solution, and the same element cannot be used twice. Return the answer in any order.
-> Example 1:
-> Input: nums = \[1, 6, 2, 10, 3\], target = 7
-> Output: \[0, 1\]
-> Explanation: 
-> nums\[0\] + nums\[1\] = 1 + 6 = 7
+<p>Return the zero-based indices of two distinct elements of <code>nums</code> whose sum equals <code>target</code>. You may return the indices in either order.</p>
+
+<p><strong>Example 1:</strong></p>
+
+<p><strong>Input:</strong> <code>nums = [1, 6, 2, 10, 3], target = 7</code></p>
+
+<p><strong>Output:</strong> <code>[0, 1]</code></p>
+
+<p><strong>Explanation:</strong> nums[0] + nums[1] = 1 + 6 = 7</p>
+
+<p><strong>Example 2:</strong></p>
+
+<p><strong>Input:</strong> <code>nums = [3, 3], target = 6</code></p>
+
+<p><strong>Output:</strong> <code>[0, 1]</code></p>
+
+<p><strong>Explanation:</strong> Equal values are allowed because the indices differ.</p>
+
+<p><strong>Constraints:</strong></p>
+
+<ul>
+<li><code>There is exactly one valid pair.</code></li>
+<li><code>The two indices must be different.</code></li>
+</ul>
 
 <!-- tuf-sync:solutions -->
 ## Saved solutions

@@ -1,10 +1,34 @@
-# 706. Intersection of two sorted arrays
+<h2><a href="https://takeuforward.org/practice/dsa/intersection-of-two-sorted-arrays">706. Intersection of Two Sorted Arrays</a></h2>
 
-[Practice on Take U Forward](https://takeuforward.org/practice/dsa/intersection-of-two-sorted-arrays) · Arrays · Two pointers
+<h3>Easy (estimated)</h3>
 
-## Goal
+<hr>
 
-Given two arrays sorted in non-decreasing order, return the values they share in sorted order. Each occurrence can be matched only once. If a value appears three times in one array and twice in the other, include it twice.
+<p>Given two arrays sorted in non-decreasing order, return the values they share in sorted order. Each occurrence can be matched only once. If a value appears three times in one array and twice in the other, include it twice.</p>
+
+<p><strong>Example 1:</strong></p>
+
+<p><strong>Input:</strong> <code>nums1 = [1, 2, 2, 2, 4], nums2 = [2, 2, 3, 4]</code></p>
+
+<p><strong>Output:</strong> <code>[2, 2, 4]</code></p>
+
+<p><strong>Explanation:</strong> Only two copies of 2 can be matched.</p>
+
+<p><strong>Example 2:</strong></p>
+
+<p><strong>Input:</strong> <code>nums1 = [1, 3], nums2 = [2, 4]</code></p>
+
+<p><strong>Output:</strong> <code>[]</code></p>
+
+<p><strong>Explanation:</strong> The arrays have no common value.</p>
+
+<p><strong>Constraints:</strong></p>
+
+<ul>
+<li><code>1 &lt;= nums1.length, nums2.length &lt;= 1000</code></li>
+<li><code>-10^4 &lt;= nums1[i], nums2[i] &lt;= 10^4</code></li>
+<li><code>Both arrays are sorted in non-decreasing order.</code></li>
+</ul>
 
 ## Worked example
 

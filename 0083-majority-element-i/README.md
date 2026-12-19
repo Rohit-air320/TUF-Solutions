@@ -1,16 +1,33 @@
-# 83. Majority element i
+<h2><a href="https://takeuforward.org/practice/dsa/majority-element-i">83. Majority Element I</a></h2>
 
-[Practice on Take U Forward](https://takeuforward.org/practice/dsa/majority-element-i)
+<h3>Easy (estimated)</h3>
 
-## Problem
+<hr>
 
-> Given an integer array nums of size n, return the majority element of the array.
-> The majority element of an array is an element that appears more than n/2 times in the array. The array is guaranteed to have a majority element.
-> Example 1:
-> Input: nums = \[7, 0, 0, 1, 7, 7, 2, 7, 7\]
-> Output: 7
-> Explanation: 
-> The number 7 appears 5 times in the 9 sized array
+<p>Return the element that appears more than <code>n / 2</code> times in the array <code>nums</code> of length <code>n</code>.</p>
+
+<p><strong>Example 1:</strong></p>
+
+<p><strong>Input:</strong> <code>nums = [7, 0, 0, 1, 7, 7, 2, 7, 7]</code></p>
+
+<p><strong>Output:</strong> <code>7</code></p>
+
+<p><strong>Explanation:</strong> The number 7 appears 5 times in the 9 sized array</p>
+
+<p><strong>Example 2:</strong></p>
+
+<p><strong>Input:</strong> <code>nums = [2, 1, 2, 2]</code></p>
+
+<p><strong>Output:</strong> <code>2</code></p>
+
+<p><strong>Explanation:</strong> The value 2 occurs three times, more than half of four.</p>
+
+<p><strong>Constraints:</strong></p>
+
+<ul>
+<li><code>The majority element exists.</code></li>
+<li><code>Its frequency is strictly greater than n / 2.</code></li>
+</ul>
 
 <!-- tuf-sync:solutions -->
 ## Saved solutions
