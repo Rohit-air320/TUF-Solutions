@@ -1,6 +1,6 @@
 <h2><a href="https://takeuforward.org/practice/dsa/majority-element-ii">119. Majority Element-II</a></h2>
 
-<h3>Unrated</h3>
+<h3>Medium</h3>
 
 <hr>
 
@@ -25,5 +25,6 @@
 <!-- tuf-sync:solutions -->
 ## Saved solutions
 
+- [0119-majority-element-ii-2.cpp](./0119-majority-element-ii-2.cpp)
 - [0119-majority-element-ii.cpp](./0119-majority-element-ii.cpp)
 <!-- /tuf-sync:solutions -->
