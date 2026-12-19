@@ -1,6 +1,6 @@
 # TUF Solutions
 
-My Take U Forward practice notebook. Open a problem’s notes to review the approach, trace an example, and check the complexity. Use **Solve** to try it again before reading the code.
+My accepted [Take U Forward](https://takeuforward.org/) solutions. Open a numbered folder for the problem statement, practice link and code. Each problem appears under all its topics.
 
 <!-- tuf-sync:index -->
 ## Take U Forward Topics
