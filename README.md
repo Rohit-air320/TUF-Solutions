@@ -5,7 +5,7 @@ My accepted [Take U Forward](https://takeuforward.org/) solutions. Open a number
 <!-- tuf-sync:index -->
 ## Take U Forward Topics
 
-**10 solved** · **10 topics**
+**11 solved** · **10 topics**
 
 ### Array
 
@@ -19,6 +19,7 @@ My accepted [Take U Forward](https://takeuforward.org/) solutions. Open a number
 | [0083-majority-element-i](./0083-majority-element-i/) |
 | [0116-find-missing-number](./0116-find-missing-number/) |
 | [0213-maximum-consecutive-ones](./0213-maximum-consecutive-ones/) |
+| [0375-rearrange-array-elements-by-sign](./0375-rearrange-array-elements-by-sign/) |
 | [0706-intersection-of-two-sorted-arrays](./0706-intersection-of-two-sorted-arrays/) |
 | [1020-merge-sorting](./1020-merge-sorting/) |
 
