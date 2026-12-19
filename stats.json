@@ -1,10 +1,10 @@
 {
   "generator": "TUF Sync",
   "difficultyTotals": {
-    "Easy": 7,
+    "Easy": 8,
     "Medium": 3,
     "Hard": 0,
-    "Unrated": 1
+    "Unrated": 0
   },
   "solved": 11,
   "problems": {
@@ -109,8 +109,8 @@
       ]
     },
     "0375-rearrange-array-elements-by-sign": {
-      "difficulty": "Unrated",
-      "ratingSource": "Unrated",
+      "difficulty": "Easy",
+      "ratingSource": "Manual",
       "topics": [
         "Array"
       ],
