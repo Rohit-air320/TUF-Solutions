@@ -2,9 +2,9 @@
   "generator": "TUF Sync",
   "difficultyTotals": {
     "Easy": 8,
-    "Medium": 3,
+    "Medium": 4,
     "Hard": 0,
-    "Unrated": 1
+    "Unrated": 0
   },
   "solved": 12,
   "problems": {
@@ -98,8 +98,8 @@
       ]
     },
     "0119-majority-element-ii": {
-      "difficulty": "Unrated",
-      "ratingSource": "Unrated",
+      "difficulty": "Medium",
+      "ratingSource": "Manual",
       "topics": [
         "Array",
         "Hash Table"
