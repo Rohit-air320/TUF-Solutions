@@ -1,6 +1,6 @@
-# Kadane s algorithm
+# 12. Kadane’s algorithm
 
-[Practice on Take U Forward](https://takeuforward.org/practice/dsa/kadane-s-algorithm)
+[Practice on Take U Forward](https://takeuforward.org/practice/dsa/kadane%27s-algorithm)
 
 ## Problem
 
@@ -15,5 +15,5 @@
 <!-- tuf-sync:solutions -->
 ## Saved solutions
 
-- [solution.cpp](./solution.cpp)
+- [0012-kadane-s-algorithm.cpp](./0012-kadane-s-algorithm.cpp)
 <!-- /tuf-sync:solutions -->

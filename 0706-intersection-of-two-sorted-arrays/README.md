@@ -1,4 +1,4 @@
-# Intersection of two sorted arrays
+# 706. Intersection of two sorted arrays
 
 [Practice on Take U Forward](https://takeuforward.org/practice/dsa/intersection-of-two-sorted-arrays) · Arrays · Two pointers
 
@@ -32,5 +32,5 @@ When one value is smaller, every remaining value in the other array is already l
 <!-- tuf-sync:solutions -->
 ## Saved solutions
 
-- [solution.cpp](./solution.cpp)
+- [0706-intersection-of-two-sorted-arrays.cpp](./0706-intersection-of-two-sorted-arrays.cpp)
 <!-- /tuf-sync:solutions -->

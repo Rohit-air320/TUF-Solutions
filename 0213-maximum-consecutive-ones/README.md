@@ -1,4 +1,4 @@
-# Maximum consecutive ones
+# 213. Maximum consecutive ones
 
 [Practice on Take U Forward](https://takeuforward.org/practice/dsa/maximum-consecutive-ones)
 
@@ -15,5 +15,5 @@
 <!-- tuf-sync:solutions -->
 ## Saved solutions
 
-- [solution.cpp](./solution.cpp)
+- [0213-maximum-consecutive-ones.cpp](./0213-maximum-consecutive-ones.cpp)
 <!-- /tuf-sync:solutions -->

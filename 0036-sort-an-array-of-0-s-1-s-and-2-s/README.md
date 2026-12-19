@@ -1,6 +1,6 @@
-# Sort an array of 0 s 1 s and 2 s
+# 36. Sort an array of 0s, 1s and 2s
 
-[Practice on Take U Forward](https://takeuforward.org/practice/dsa/sort-an-array-of-0-s-1-s-and-2-s)
+[Practice on Take U Forward](https://takeuforward.org/practice/dsa/sort-an-array-of-0%27s-1%27s-and-2%27s)
 
 ## Problem
 
@@ -15,5 +15,5 @@
 <!-- tuf-sync:solutions -->
 ## Saved solutions
 
-- [solution.cpp](./solution.cpp)
+- [0036-sort-an-array-of-0-s-1-s-and-2-s.cpp](./0036-sort-an-array-of-0-s-1-s-and-2-s.cpp)
 <!-- /tuf-sync:solutions -->

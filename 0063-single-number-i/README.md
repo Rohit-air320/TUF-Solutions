@@ -1,6 +1,6 @@
-# Single number i
+# 63. Single number i
 
-[Practice on Take U Forward](https://takeuforward.org/practice/dsa/single-number-i)
+[Practice on Take U Forward](https://takeuforward.org/practice/dsa/single-number---i)
 
 ## Problem
 
@@ -13,5 +13,5 @@
 <!-- tuf-sync:solutions -->
 ## Saved solutions
 
-- [solution.cpp](./solution.cpp)
+- [0063-single-number-i.cpp](./0063-single-number-i.cpp)
 <!-- /tuf-sync:solutions -->

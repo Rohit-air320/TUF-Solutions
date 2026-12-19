@@ -1,0 +1,111 @@
+{
+  "generator": "TUF Sync",
+  "solved": 10,
+  "problems": {
+    "0001-two-sum": {
+      "topics": [
+        "Array",
+        "Hash Table"
+      ],
+      "practice": "https://takeuforward.org/practice/dsa/two-sum",
+      "files": [
+        "0001-two-sum.cpp"
+      ]
+    },
+    "0012-kadane-s-algorithm": {
+      "topics": [
+        "Array",
+        "Divide and Conquer",
+        "Dynamic Programming"
+      ],
+      "practice": "https://takeuforward.org/practice/dsa/kadane%27s-algorithm",
+      "files": [
+        "0012-kadane-s-algorithm.cpp"
+      ]
+    },
+    "0036-sort-an-array-of-0-s-1-s-and-2-s": {
+      "topics": [
+        "Array",
+        "Sorting",
+        "Two Pointers"
+      ],
+      "practice": "https://takeuforward.org/practice/dsa/sort-an-array-of-0%27s-1%27s-and-2%27s",
+      "files": [
+        "0036-sort-an-array-of-0-s-1-s-and-2-s.cpp"
+      ]
+    },
+    "0050-best-time-to-buy-and-sell-stock": {
+      "topics": [
+        "Array",
+        "Dynamic Programming",
+        "Greedy"
+      ],
+      "practice": "https://takeuforward.org/practice/dsa/best-time-to-buy-and-sell-stock",
+      "files": [
+        "0050-best-time-to-buy-and-sell-stock.cpp"
+      ]
+    },
+    "0063-single-number-i": {
+      "topics": [
+        "Array",
+        "Bit Manipulation"
+      ],
+      "practice": "https://takeuforward.org/practice/dsa/single-number---i",
+      "files": [
+        "0063-single-number-i.cpp"
+      ]
+    },
+    "0083-majority-element-i": {
+      "topics": [
+        "Array",
+        "Counting",
+        "Hash Table"
+      ],
+      "practice": "https://takeuforward.org/practice/dsa/majority-element-i",
+      "files": [
+        "0083-majority-element-i.cpp"
+      ]
+    },
+    "0116-find-missing-number": {
+      "topics": [
+        "Array",
+        "Bit Manipulation",
+        "Math"
+      ],
+      "practice": "https://takeuforward.org/practice/dsa/find-missing-number",
+      "files": [
+        "0116-find-missing-number.cpp"
+      ]
+    },
+    "0213-maximum-consecutive-ones": {
+      "topics": [
+        "Array"
+      ],
+      "practice": "https://takeuforward.org/practice/dsa/maximum-consecutive-ones",
+      "files": [
+        "0213-maximum-consecutive-ones.cpp"
+      ]
+    },
+    "0706-intersection-of-two-sorted-arrays": {
+      "topics": [
+        "Array",
+        "Two Pointers"
+      ],
+      "practice": "https://takeuforward.org/practice/dsa/intersection-of-two-sorted-arrays",
+      "files": [
+        "0706-intersection-of-two-sorted-arrays.cpp"
+      ]
+    },
+    "1020-merge-sorting": {
+      "topics": [
+        "Array",
+        "Divide and Conquer",
+        "Sorting"
+      ],
+      "practice": "https://takeuforward.org/practice/dsa/merge-sorting",
+      "files": [
+        "1020-merge-sorting.cpp"
+      ]
+    }
+  }
+}

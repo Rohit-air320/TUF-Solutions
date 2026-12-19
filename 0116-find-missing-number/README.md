@@ -1,4 +1,4 @@
-# Find missing number
+# 116. Find missing number
 
 [Practice on Take U Forward](https://takeuforward.org/practice/dsa/find-missing-number)
 
@@ -14,5 +14,5 @@
 <!-- tuf-sync:solutions -->
 ## Saved solutions
 
-- [solution.cpp](./solution.cpp)
+- [0116-find-missing-number.cpp](./0116-find-missing-number.cpp)
 <!-- /tuf-sync:solutions -->

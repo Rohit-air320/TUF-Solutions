@@ -1,4 +1,4 @@
-# Merge sorting
+# 1020. Merge sorting
 
 [Practice problem 1020](https://takeuforward.org/practice/dsa/merge-sorting) · Arrays · Divide and conquer
 
@@ -33,5 +33,5 @@ For the final merge, compare the first unused values. Take 1, then 3, then 4, th
 <!-- tuf-sync:solutions -->
 ## Saved solutions
 
-- [solution.cpp](./solution.cpp)
+- [1020-merge-sorting.cpp](./1020-merge-sorting.cpp)
 <!-- /tuf-sync:solutions -->

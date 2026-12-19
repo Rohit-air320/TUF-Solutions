@@ -1,4 +1,4 @@
-# Best time to buy and sell stock
+# 50. Best time to buy and sell stock
 
 [Practice on Take U Forward](https://takeuforward.org/practice/dsa/best-time-to-buy-and-sell-stock)
 
@@ -14,5 +14,5 @@
 <!-- tuf-sync:solutions -->
 ## Saved solutions
 
-- [solution.cpp](./solution.cpp)
+- [0050-best-time-to-buy-and-sell-stock.cpp](./0050-best-time-to-buy-and-sell-stock.cpp)
 <!-- /tuf-sync:solutions -->

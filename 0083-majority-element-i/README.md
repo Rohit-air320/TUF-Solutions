@@ -1,4 +1,4 @@
-# Majority element i
+# 83. Majority element i
 
 [Practice on Take U Forward](https://takeuforward.org/practice/dsa/majority-element-i)
 
@@ -15,5 +15,5 @@
 <!-- tuf-sync:solutions -->
 ## Saved solutions
 
-- [solution.cpp](./solution.cpp)
+- [0083-majority-element-i.cpp](./0083-majority-element-i.cpp)
 <!-- /tuf-sync:solutions -->

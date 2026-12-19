@@ -1,4 +1,4 @@
-# Two sum
+# 1. Two sum
 
 [Practice on Take U Forward](https://takeuforward.org/practice/dsa/two-sum)
 
@@ -15,5 +15,5 @@
 <!-- tuf-sync:solutions -->
 ## Saved solutions
 
-- [solution.cpp](./solution.cpp)
+- [0001-two-sum.cpp](./0001-two-sum.cpp)
 <!-- /tuf-sync:solutions -->
