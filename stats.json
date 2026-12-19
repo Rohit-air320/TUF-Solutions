@@ -4,9 +4,9 @@
     "Easy": 8,
     "Medium": 3,
     "Hard": 0,
-    "Unrated": 0
+    "Unrated": 1
   },
-  "solved": 11,
+  "solved": 12,
   "problems": {
     "0001-two-sum": {
       "difficulty": "Easy",
@@ -95,6 +95,18 @@
       "practice": "https://takeuforward.org/practice/dsa/find-missing-number",
       "files": [
         "0116-find-missing-number.cpp"
+      ]
+    },
+    "0119-majority-element-ii": {
+      "difficulty": "Unrated",
+      "ratingSource": "Unrated",
+      "topics": [
+        "Array",
+        "Hash Table"
+      ],
+      "practice": "https://takeuforward.org/practice/dsa/majority-element-ii",
+      "files": [
+        "0119-majority-element-ii.cpp"
       ]
     },
     "0213-maximum-consecutive-ones": {
