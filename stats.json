@@ -1,10 +1,10 @@
 {
   "generator": "TUF Sync",
   "difficultyTotals": {
-    "Easy": 8,
+    "Easy": 9,
     "Medium": 4,
     "Hard": 0,
-    "Unrated": 1
+    "Unrated": 0
   },
   "solved": 13,
   "problems": {
@@ -112,8 +112,8 @@
       ]
     },
     "0161-pascals-triangle-i": {
-      "difficulty": "Unrated",
-      "ratingSource": "Unrated",
+      "difficulty": "Easy",
+      "ratingSource": "Manual",
       "topics": [
         "Matrices"
       ],
