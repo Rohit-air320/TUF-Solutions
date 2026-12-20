@@ -1,6 +1,6 @@
 <h2><a href="https://takeuforward.org/practice/dsa/pascals-triangle-i">161. Pascal's Triangle I</a></h2>
 
-<h3>Unrated</h3>
+<h3>Easy</h3>
 
 <hr>
 
@@ -39,5 +39,6 @@
 <!-- tuf-sync:solutions -->
 ## Saved solutions
 
+- [0161-pascals-triangle-i-2.cpp](./0161-pascals-triangle-i-2.cpp)
 - [0161-pascals-triangle-i.cpp](./0161-pascals-triangle-i.cpp)
 <!-- /tuf-sync:solutions -->
