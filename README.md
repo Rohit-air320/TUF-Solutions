@@ -5,7 +5,7 @@ My accepted [Take U Forward](https://takeuforward.org/) solutions. Open a number
 <!-- tuf-sync:index -->
 ## Take U Forward Topics
 
-**15 solved** · **11 topics**
+**16 solved** · **11 topics**
 
 ### Array
 
@@ -13,6 +13,7 @@ My accepted [Take U Forward](https://takeuforward.org/) solutions. Open a number
 | --- |
 | [0001-two-sum](./0001-two-sum/) |
 | [0012-kadane-s-algorithm](./0012-kadane-s-algorithm/) |
+| [0034-set-matrix-zeroes](./0034-set-matrix-zeroes/) |
 | [0036-sort-an-array-of-0-s-1-s-and-2-s](./0036-sort-an-array-of-0-s-1-s-and-2-s/) |
 | [0050-best-time-to-buy-and-sell-stock](./0050-best-time-to-buy-and-sell-stock/) |
 | [0063-single-number-i](./0063-single-number-i/) |
@@ -75,6 +76,7 @@ My accepted [Take U Forward](https://takeuforward.org/) solutions. Open a number
 
 | Problem |
 | --- |
+| [0034-set-matrix-zeroes](./0034-set-matrix-zeroes/) |
 | [0161-pascals-triangle-i](./0161-pascals-triangle-i/) |
 | [0378-pascals-triangle-ii](./0378-pascals-triangle-ii/) |
 | [0945-pascals-triangle-iii](./0945-pascals-triangle-iii/) |
