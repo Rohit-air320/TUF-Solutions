@@ -5,7 +5,7 @@ My accepted [Take U Forward](https://takeuforward.org/) solutions. Open a number
 <!-- tuf-sync:index -->
 ## Take U Forward Topics
 
-**14 solved** · **11 topics**
+**15 solved** · **11 topics**
 
 ### Array
 
@@ -77,6 +77,7 @@ My accepted [Take U Forward](https://takeuforward.org/) solutions. Open a number
 | --- |
 | [0161-pascals-triangle-i](./0161-pascals-triangle-i/) |
 | [0378-pascals-triangle-ii](./0378-pascals-triangle-ii/) |
+| [0945-pascals-triangle-iii](./0945-pascals-triangle-iii/) |
 
 ### Sorting
 
