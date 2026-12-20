@@ -4,9 +4,9 @@
     "Easy": 9,
     "Medium": 6,
     "Hard": 0,
-    "Unrated": 0
+    "Unrated": 1
   },
-  "solved": 15,
+  "solved": 16,
   "problems": {
     "0001-two-sum": {
       "difficulty": "Easy",
@@ -31,6 +31,18 @@
       "practice": "https://takeuforward.org/practice/dsa/kadane%27s-algorithm",
       "files": [
         "0012-kadane-s-algorithm.cpp"
+      ]
+    },
+    "0034-set-matrix-zeroes": {
+      "difficulty": "Unrated",
+      "ratingSource": "Unrated",
+      "topics": [
+        "Array",
+        "Matrices"
+      ],
+      "practice": "https://takeuforward.org/practice/dsa/set-matrix-zeroes",
+      "files": [
+        "0034-set-matrix-zeroes.cpp"
       ]
     },
     "0036-sort-an-array-of-0-s-1-s-and-2-s": {
