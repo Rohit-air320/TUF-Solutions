@@ -119,6 +119,7 @@
       ],
       "practice": "https://takeuforward.org/practice/dsa/pascals-triangle-i",
       "files": [
+        "0161-pascals-triangle-i-2.cpp",
         "0161-pascals-triangle-i.cpp"
       ]
     },
