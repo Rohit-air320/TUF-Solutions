@@ -4,9 +4,9 @@
     "Easy": 9,
     "Medium": 5,
     "Hard": 0,
-    "Unrated": 0
+    "Unrated": 1
   },
-  "solved": 14,
+  "solved": 15,
   "problems": {
     "0001-two-sum": {
       "difficulty": "Easy",
@@ -166,6 +166,17 @@
       "practice": "https://takeuforward.org/practice/dsa/intersection-of-two-sorted-arrays",
       "files": [
         "0706-intersection-of-two-sorted-arrays.cpp"
+      ]
+    },
+    "0945-pascals-triangle-iii": {
+      "difficulty": "Unrated",
+      "ratingSource": "Unrated",
+      "topics": [
+        "Matrices"
+      ],
+      "practice": "https://takeuforward.org/practice/dsa/pascals-triangle-iii",
+      "files": [
+        "0945-pascals-triangle-iii.cpp"
       ]
     },
     "1020-merge-sorting": {
