@@ -5,7 +5,7 @@ My accepted [Take U Forward](https://takeuforward.org/) solutions. Open a number
 <!-- tuf-sync:index -->
 ## Take U Forward Topics
 
-**12 solved** · **10 topics**
+**13 solved** · **11 topics**
 
 ### Array
 
@@ -70,6 +70,12 @@ My accepted [Take U Forward](https://takeuforward.org/) solutions. Open a number
 | Problem |
 | --- |
 | [0116-find-missing-number](./0116-find-missing-number/) |
+
+### Matrices
+
+| Problem |
+| --- |
+| [0161-pascals-triangle-i](./0161-pascals-triangle-i/) |
 
 ### Sorting
 
