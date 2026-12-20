@@ -2,9 +2,9 @@
   "generator": "TUF Sync",
   "difficultyTotals": {
     "Easy": 9,
-    "Medium": 5,
+    "Medium": 6,
     "Hard": 0,
-    "Unrated": 1
+    "Unrated": 0
   },
   "solved": 15,
   "problems": {
@@ -169,8 +169,8 @@
       ]
     },
     "0945-pascals-triangle-iii": {
-      "difficulty": "Unrated",
-      "ratingSource": "Unrated",
+      "difficulty": "Medium",
+      "ratingSource": "Manual",
       "topics": [
         "Matrices"
       ],
