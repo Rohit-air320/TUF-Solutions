@@ -2,9 +2,9 @@
   "generator": "TUF Sync",
   "difficultyTotals": {
     "Easy": 9,
-    "Medium": 6,
+    "Medium": 7,
     "Hard": 0,
-    "Unrated": 1
+    "Unrated": 0
   },
   "solved": 16,
   "problems": {
@@ -34,8 +34,8 @@
       ]
     },
     "0034-set-matrix-zeroes": {
-      "difficulty": "Unrated",
-      "ratingSource": "Unrated",
+      "difficulty": "Medium",
+      "ratingSource": "Manual",
       "topics": [
         "Array",
         "Matrices"
