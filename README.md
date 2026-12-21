@@ -5,7 +5,7 @@ My accepted [Take U Forward](https://takeuforward.org/) solutions. Open a number
 <!-- tuf-sync:index -->
 ## Take U Forward Topics
 
-**19 solved** · **11 topics**
+**20 solved** · **11 topics**
 
 ### Array
 
@@ -27,6 +27,7 @@ My accepted [Take U Forward](https://takeuforward.org/) solutions. Open a number
 | [0706-intersection-of-two-sorted-arrays](./0706-intersection-of-two-sorted-arrays/) |
 | [0899-floor-and-ceil-in-sorted-array](./0899-floor-and-ceil-in-sorted-array/) |
 | [1020-merge-sorting](./1020-merge-sorting/) |
+| [1031-selection-sort](./1031-selection-sort/) |
 
 ### Bit Manipulation
 
@@ -91,6 +92,7 @@ My accepted [Take U Forward](https://takeuforward.org/) solutions. Open a number
 | --- |
 | [0036-sort-an-array-of-0-s-1-s-and-2-s](./0036-sort-an-array-of-0-s-1-s-and-2-s/) |
 | [1020-merge-sorting](./1020-merge-sorting/) |
+| [1031-selection-sort](./1031-selection-sort/) |
 
 ### Two Pointers
 
