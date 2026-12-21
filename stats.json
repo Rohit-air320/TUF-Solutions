@@ -2,9 +2,9 @@
   "generator": "TUF Sync",
   "difficultyTotals": {
     "Easy": 9,
-    "Medium": 6,
+    "Medium": 7,
     "Hard": 1,
-    "Unrated": 1
+    "Unrated": 0
   },
   "solved": 17,
   "problems": {
@@ -124,8 +124,8 @@
       ]
     },
     "0138-find-the-repeating-and-missing-number": {
-      "difficulty": "Unrated",
-      "ratingSource": "Unrated",
+      "difficulty": "Medium",
+      "ratingSource": "Manual",
       "topics": [
         "Array",
         "Bit Manipulation"
