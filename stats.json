@@ -4,9 +4,9 @@
     "Easy": 10,
     "Medium": 7,
     "Hard": 2,
-    "Unrated": 0
+    "Unrated": 1
   },
-  "solved": 19,
+  "solved": 20,
   "problems": {
     "0001-two-sum": {
       "difficulty": "Easy",
@@ -236,6 +236,18 @@
       "practice": "https://takeuforward.org/practice/dsa/merge-sorting",
       "files": [
         "1020-merge-sorting.cpp"
+      ]
+    },
+    "1031-selection-sort": {
+      "difficulty": "Unrated",
+      "ratingSource": "Unrated",
+      "topics": [
+        "Array",
+        "Sorting"
+      ],
+      "practice": "https://takeuforward.org/practice/dsa/selection-sort",
+      "files": [
+        "1031-selection-sort.cpp"
       ]
     }
   }
