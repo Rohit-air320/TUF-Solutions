@@ -4,9 +4,9 @@
     "Easy": 9,
     "Medium": 6,
     "Hard": 1,
-    "Unrated": 0
+    "Unrated": 1
   },
-  "solved": 16,
+  "solved": 17,
   "problems": {
     "0001-two-sum": {
       "difficulty": "Easy",
@@ -121,6 +121,18 @@
         "0119-majority-element-ii-2.cpp",
         "0119-majority-element-ii-3.cpp",
         "0119-majority-element-ii.cpp"
+      ]
+    },
+    "0138-find-the-repeating-and-missing-number": {
+      "difficulty": "Unrated",
+      "ratingSource": "Unrated",
+      "topics": [
+        "Array",
+        "Bit Manipulation"
+      ],
+      "practice": "https://takeuforward.org/practice/dsa/find-the-repeating-and-missing-number",
+      "files": [
+        "0138-find-the-repeating-and-missing-number.cpp"
       ]
     },
     "0161-pascals-triangle-i": {
