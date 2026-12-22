@@ -21,4 +21,9 @@ public:
             else{
                 int temp = nums[high];
                 nums[high] = nums[mid];
-                n
+                nums[mid] = temp;
+                high--;
+            }
+        }
+    }
+};
