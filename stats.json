@@ -187,6 +187,11 @@
           "name": "Lower and upper bounds",
           "time": "O(log n)",
           "space": "O(1)"
+        },
+        "0279-first-and-last-occurrence.cpp": {
+          "name": "Two directional binary searches",
+          "time": "O(log n)",
+          "space": "O(1)"
         }
       }
     },
