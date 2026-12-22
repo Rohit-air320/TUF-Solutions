@@ -5,100 +5,110 @@ My accepted [Take U Forward](https://takeuforward.org/) solutions. Open a number
 <!-- tuf-sync:index -->
 ## Take U Forward Topics
 
-**21 solved** · **11 topics**
+**21 solved** · **12 topics**
+
+Easy **11** · Medium **8** · Hard **2** · Unrated **0**
 
 ### Array
 
-| Problem |
-| --- |
-| [0001-two-sum](./0001-two-sum/) |
-| [0012-kadane-s-algorithm](./0012-kadane-s-algorithm/) |
-| [0034-set-matrix-zeroes](./0034-set-matrix-zeroes/) |
-| [0036-sort-an-array-of-0-s-1-s-and-2-s](./0036-sort-an-array-of-0-s-1-s-and-2-s/) |
-| [0050-best-time-to-buy-and-sell-stock](./0050-best-time-to-buy-and-sell-stock/) |
-| [0063-single-number-i](./0063-single-number-i/) |
-| [0083-majority-element-i](./0083-majority-element-i/) |
-| [0116-find-missing-number](./0116-find-missing-number/) |
-| [0119-majority-element-ii](./0119-majority-element-ii/) |
-| [0138-find-the-repeating-and-missing-number](./0138-find-the-repeating-and-missing-number/) |
-| [0213-maximum-consecutive-ones](./0213-maximum-consecutive-ones/) |
-| [0255-search-insert-position](./0255-search-insert-position/) |
-| [0279-first-and-last-occurrence](./0279-first-and-last-occurrence/) |
-| [0375-rearrange-array-elements-by-sign](./0375-rearrange-array-elements-by-sign/) |
-| [0706-intersection-of-two-sorted-arrays](./0706-intersection-of-two-sorted-arrays/) |
-| [0899-floor-and-ceil-in-sorted-array](./0899-floor-and-ceil-in-sorted-array/) |
-| [1020-merge-sorting](./1020-merge-sorting/) |
-| [1031-selection-sort](./1031-selection-sort/) |
+| Problem | Difficulty | Approaches |
+| --- | --- | ---: |
+| [0001-two-sum](./0001-two-sum/) | Easy | 1 |
+| [0012-kadane-s-algorithm](./0012-kadane-s-algorithm/) | Medium | 1 |
+| [0034-set-matrix-zeroes](./0034-set-matrix-zeroes/) | Hard | 1 |
+| [0036-sort-an-array-of-0-s-1-s-and-2-s](./0036-sort-an-array-of-0-s-1-s-and-2-s/) | Medium | 1 |
+| [0050-best-time-to-buy-and-sell-stock](./0050-best-time-to-buy-and-sell-stock/) | Easy | 1 |
+| [0063-single-number-i](./0063-single-number-i/) | Easy | 1 |
+| [0083-majority-element-i](./0083-majority-element-i/) | Easy | 1 |
+| [0116-find-missing-number](./0116-find-missing-number/) | Easy | 1 |
+| [0119-majority-element-ii](./0119-majority-element-ii/) | Medium | 3 |
+| [0138-find-the-repeating-and-missing-number](./0138-find-the-repeating-and-missing-number/) | Hard | 1 |
+| [0213-maximum-consecutive-ones](./0213-maximum-consecutive-ones/) | Easy | 1 |
+| [0255-search-insert-position](./0255-search-insert-position/) | Easy | 1 |
+| [0279-first-and-last-occurrence](./0279-first-and-last-occurrence/) | Medium | 2 |
+| [0375-rearrange-array-elements-by-sign](./0375-rearrange-array-elements-by-sign/) | Easy | 1 |
+| [0706-intersection-of-two-sorted-arrays](./0706-intersection-of-two-sorted-arrays/) | Easy | 1 |
+| [0899-floor-and-ceil-in-sorted-array](./0899-floor-and-ceil-in-sorted-array/) | Medium | 1 |
+| [1020-merge-sorting](./1020-merge-sorting/) | Medium | 1 |
+| [1031-selection-sort](./1031-selection-sort/) | Easy | 1 |
+
+### Binary Search
+
+| Problem | Difficulty | Approaches |
+| --- | --- | ---: |
+| [0255-search-insert-position](./0255-search-insert-position/) | Easy | 1 |
+| [0279-first-and-last-occurrence](./0279-first-and-last-occurrence/) | Medium | 2 |
+| [0899-floor-and-ceil-in-sorted-array](./0899-floor-and-ceil-in-sorted-array/) | Medium | 1 |
 
 ### Bit Manipulation
 
-| Problem |
-| --- |
-| [0063-single-number-i](./0063-single-number-i/) |
-| [0116-find-missing-number](./0116-find-missing-number/) |
-| [0138-find-the-repeating-and-missing-number](./0138-find-the-repeating-and-missing-number/) |
+| Problem | Difficulty | Approaches |
+| --- | --- | ---: |
+| [0063-single-number-i](./0063-single-number-i/) | Easy | 1 |
+| [0116-find-missing-number](./0116-find-missing-number/) | Easy | 1 |
+| [0138-find-the-repeating-and-missing-number](./0138-find-the-repeating-and-missing-number/) | Hard | 1 |
 
 ### Counting
 
-| Problem |
-| --- |
-| [0083-majority-element-i](./0083-majority-element-i/) |
+| Problem | Difficulty | Approaches |
+| --- | --- | ---: |
+| [0083-majority-element-i](./0083-majority-element-i/) | Easy | 1 |
 
 ### Divide and Conquer
 
-| Problem |
-| --- |
-| [0012-kadane-s-algorithm](./0012-kadane-s-algorithm/) |
-| [1020-merge-sorting](./1020-merge-sorting/) |
+| Problem | Difficulty | Approaches |
+| --- | --- | ---: |
+| [0012-kadane-s-algorithm](./0012-kadane-s-algorithm/) | Medium | 1 |
+| [1020-merge-sorting](./1020-merge-sorting/) | Medium | 1 |
 
 ### Dynamic Programming
 
-| Problem |
-| --- |
-| [0012-kadane-s-algorithm](./0012-kadane-s-algorithm/) |
-| [0050-best-time-to-buy-and-sell-stock](./0050-best-time-to-buy-and-sell-stock/) |
+| Problem | Difficulty | Approaches |
+| --- | --- | ---: |
+| [0012-kadane-s-algorithm](./0012-kadane-s-algorithm/) | Medium | 1 |
+| [0050-best-time-to-buy-and-sell-stock](./0050-best-time-to-buy-and-sell-stock/) | Easy | 1 |
 
 ### Greedy
 
-| Problem |
-| --- |
-| [0050-best-time-to-buy-and-sell-stock](./0050-best-time-to-buy-and-sell-stock/) |
+| Problem | Difficulty | Approaches |
+| --- | --- | ---: |
+| [0050-best-time-to-buy-and-sell-stock](./0050-best-time-to-buy-and-sell-stock/) | Easy | 1 |
 
 ### Hash Table
 
-| Problem |
-| --- |
-| [0001-two-sum](./0001-two-sum/) |
-| [0083-majority-element-i](./0083-majority-element-i/) |
-| [0119-majority-element-ii](./0119-majority-element-ii/) |
+| Problem | Difficulty | Approaches |
+| --- | --- | ---: |
+| [0001-two-sum](./0001-two-sum/) | Easy | 1 |
+| [0083-majority-element-i](./0083-majority-element-i/) | Easy | 1 |
+| [0119-majority-element-ii](./0119-majority-element-ii/) | Medium | 3 |
 
 ### Math
 
-| Problem |
-| --- |
-| [0116-find-missing-number](./0116-find-missing-number/) |
+| Problem | Difficulty | Approaches |
+| --- | --- | ---: |
+| [0116-find-missing-number](./0116-find-missing-number/) | Easy | 1 |
 
 ### Matrices
 
-| Problem |
-| --- |
-| [0034-set-matrix-zeroes](./0034-set-matrix-zeroes/) |
-| [0161-pascals-triangle-i](./0161-pascals-triangle-i/) |
-| [0378-pascals-triangle-ii](./0378-pascals-triangle-ii/) |
-| [0945-pascals-triangle-iii](./0945-pascals-triangle-iii/) |
+| Problem | Difficulty | Approaches |
+| --- | --- | ---: |
+| [0034-set-matrix-zeroes](./0034-set-matrix-zeroes/) | Hard | 1 |
+| [0161-pascals-triangle-i](./0161-pascals-triangle-i/) | Easy | 2 |
+| [0378-pascals-triangle-ii](./0378-pascals-triangle-ii/) | Medium | 1 |
+| [0945-pascals-triangle-iii](./0945-pascals-triangle-iii/) | Medium | 1 |
 
 ### Sorting
 
-| Problem |
-| --- |
-| [0036-sort-an-array-of-0-s-1-s-and-2-s](./0036-sort-an-array-of-0-s-1-s-and-2-s/) |
-| [1020-merge-sorting](./1020-merge-sorting/) |
-| [1031-selection-sort](./1031-selection-sort/) |
+| Problem | Difficulty | Approaches |
+| --- | --- | ---: |
+| [0036-sort-an-array-of-0-s-1-s-and-2-s](./0036-sort-an-array-of-0-s-1-s-and-2-s/) | Medium | 1 |
+| [1020-merge-sorting](./1020-merge-sorting/) | Medium | 1 |
+| [1031-selection-sort](./1031-selection-sort/) | Easy | 1 |
 
 ### Two Pointers
 
-| Problem |
-| --- |
-| [0036-sort-an-array-of-0-s-1-s-and-2-s](./0036-sort-an-array-of-0-s-1-s-and-2-s/) |
-| [0706-intersection-of-two-sorted-arrays](./0706-intersection-of-two-sorted-arrays/) |
+| Problem | Difficulty | Approaches |
+| --- | --- | ---: |
+| [0036-sort-an-array-of-0-s-1-s-and-2-s](./0036-sort-an-array-of-0-s-1-s-and-2-s/) | Medium | 1 |
+| [0706-intersection-of-two-sorted-arrays](./0706-intersection-of-two-sorted-arrays/) | Easy | 1 |
 <!-- /tuf-sync:index -->
