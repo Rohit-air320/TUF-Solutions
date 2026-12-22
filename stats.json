@@ -4,9 +4,9 @@
     "Easy": 11,
     "Medium": 8,
     "Hard": 2,
-    "Unrated": 0
+    "Unrated": 1
   },
-  "solved": 21,
+  "solved": 22,
   "problems": {
     "0001-two-sum": {
       "difficulty": "Easy",
@@ -227,6 +227,18 @@
       "practice": "https://takeuforward.org/practice/dsa/intersection-of-two-sorted-arrays",
       "files": [
         "0706-intersection-of-two-sorted-arrays.cpp"
+      ]
+    },
+    "0839-count-occurrences-in-a-sorted-array": {
+      "difficulty": "Unrated",
+      "ratingSource": "Unrated",
+      "topics": [
+        "Array",
+        "Binary Search"
+      ],
+      "practice": "https://takeuforward.org/practice/dsa/count-occurrences-in-a-sorted-array",
+      "files": [
+        "0839-count-occurrences-in-a-sorted-array.cpp"
       ]
     },
     "0899-floor-and-ceil-in-sorted-array": {
