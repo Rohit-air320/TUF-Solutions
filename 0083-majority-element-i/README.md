@@ -32,5 +32,7 @@
 <!-- tuf-sync:solutions -->
 ## Saved solutions
 
-- [0083-majority-element-i.cpp](./0083-majority-element-i.cpp)
+| Approach | Time | Space | Source |
+| --- | --- | --- | --- |
+| Version 1 · CPP | — | — | [0083-majority-element-i.cpp](./0083-majority-element-i.cpp) |
 <!-- /tuf-sync:solutions -->
