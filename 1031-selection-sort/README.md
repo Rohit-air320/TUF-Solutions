@@ -1,6 +1,6 @@
 <h2><a href="https://takeuforward.org/practice/dsa/selection-sort">1031. Selection Sort</a></h2>
 
-<h3>Unrated</h3>
+<h3>Easy</h3>
 
 <hr>
 
@@ -27,5 +27,7 @@
 <!-- tuf-sync:solutions -->
 ## Saved solutions
 
-- [1031-selection-sort.cpp](./1031-selection-sort.cpp)
+| Approach | Time | Space | Source |
+| --- | --- | --- | --- |
+| Version 1 · CPP | — | — | [1031-selection-sort.cpp](./1031-selection-sort.cpp) |
 <!-- /tuf-sync:solutions -->
