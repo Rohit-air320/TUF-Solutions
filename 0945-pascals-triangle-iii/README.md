@@ -1,6 +1,6 @@
 <h2><a href="https://takeuforward.org/practice/dsa/pascals-triangle-iii">945. Pascal's Triangle III</a></h2>
 
-<h3>Unrated</h3>
+<h3>Medium</h3>
 
 <hr>
 
@@ -33,5 +33,7 @@
 <!-- tuf-sync:solutions -->
 ## Saved solutions
 
-- [0945-pascals-triangle-iii.cpp](./0945-pascals-triangle-iii.cpp)
+| Approach | Time | Space | Source |
+| --- | --- | --- | --- |
+| Version 1 · CPP | — | — | [0945-pascals-triangle-iii.cpp](./0945-pascals-triangle-iii.cpp) |
 <!-- /tuf-sync:solutions -->
