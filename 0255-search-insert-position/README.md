@@ -1,6 +1,6 @@
 <h2><a href="https://takeuforward.org/practice/dsa/search-insert-position">255. Search insert position</a></h2>
 
-<h3>Unrated</h3>
+<h3>Easy</h3>
 
 <hr>
 
@@ -25,5 +25,7 @@
 <!-- tuf-sync:solutions -->
 ## Saved solutions
 
-- [0255-search-insert-position.cpp](./0255-search-insert-position.cpp)
+| Approach | Time | Space | Source |
+| --- | --- | --- | --- |
+| Version 1 · CPP | — | — | [0255-search-insert-position.cpp](./0255-search-insert-position.cpp) |
 <!-- /tuf-sync:solutions -->
