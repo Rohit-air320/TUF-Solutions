@@ -32,5 +32,7 @@
 <!-- tuf-sync:solutions -->
 ## Saved solutions
 
-- [0050-best-time-to-buy-and-sell-stock.cpp](./0050-best-time-to-buy-and-sell-stock.cpp)
+| Approach | Time | Space | Source |
+| --- | --- | --- | --- |
+| Version 1 · CPP | — | — | [0050-best-time-to-buy-and-sell-stock.cpp](./0050-best-time-to-buy-and-sell-stock.cpp) |
 <!-- /tuf-sync:solutions -->
