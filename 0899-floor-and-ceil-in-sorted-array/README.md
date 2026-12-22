@@ -1,6 +1,6 @@
 <h2><a href="https://takeuforward.org/practice/dsa/floor-and-ceil-in-sorted-array">899. Floor and Ceil in Sorted Array</a></h2>
 
-<h3>Unrated</h3>
+<h3>Medium</h3>
 
 <hr>
 
@@ -25,5 +25,7 @@
 <!-- tuf-sync:solutions -->
 ## Saved solutions
 
-- [0899-floor-and-ceil-in-sorted-array.cpp](./0899-floor-and-ceil-in-sorted-array.cpp)
+| Approach | Time | Space | Source |
+| --- | --- | --- | --- |
+| Version 1 · CPP | — | — | [0899-floor-and-ceil-in-sorted-array.cpp](./0899-floor-and-ceil-in-sorted-array.cpp) |
 <!-- /tuf-sync:solutions -->
