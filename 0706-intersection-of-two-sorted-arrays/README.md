@@ -56,5 +56,7 @@ When one value is smaller, every remaining value in the other array is already l
 <!-- tuf-sync:solutions -->
 ## Saved solutions
 
-- [0706-intersection-of-two-sorted-arrays.cpp](./0706-intersection-of-two-sorted-arrays.cpp)
+| Approach | Time | Space | Source |
+| --- | --- | --- | --- |
+| Version 1 · CPP | — | — | [0706-intersection-of-two-sorted-arrays.cpp](./0706-intersection-of-two-sorted-arrays.cpp) |
 <!-- /tuf-sync:solutions -->
