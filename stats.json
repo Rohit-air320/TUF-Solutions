@@ -2,9 +2,9 @@
   "generator": "TUF Sync",
   "difficultyTotals": {
     "Easy": 11,
-    "Medium": 9,
+    "Medium": 10,
     "Hard": 2,
-    "Unrated": 1
+    "Unrated": 0
   },
   "solved": 23,
   "problems": {
@@ -59,8 +59,8 @@
       ]
     },
     "0046-search-in-rotated-sorted-array-i": {
-      "difficulty": "Unrated",
-      "ratingSource": "Unrated",
+      "difficulty": "Medium",
+      "ratingSource": "Manual",
       "topics": [
         "Array",
         "Binary Search"
