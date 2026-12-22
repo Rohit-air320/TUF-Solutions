@@ -23,6 +23,8 @@
 <!-- tuf-sync:solutions -->
 ## Saved solutions
 
-- [0279-first-and-last-occurrence-2.cpp](./0279-first-and-last-occurrence-2.cpp)
-- [0279-first-and-last-occurrence.cpp](./0279-first-and-last-occurrence.cpp)
+| Approach | Time | Space | Source |
+| --- | --- | --- | --- |
+| Version 1 · CPP | — | — | [0279-first-and-last-occurrence.cpp](./0279-first-and-last-occurrence.cpp) |
+| Version 2 · CPP | — | — | [0279-first-and-last-occurrence-2.cpp](./0279-first-and-last-occurrence-2.cpp) |
 <!-- /tuf-sync:solutions -->
