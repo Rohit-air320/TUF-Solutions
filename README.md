@@ -5,9 +5,9 @@ My accepted [Take U Forward](https://takeuforward.org/) solutions. Open a number
 <!-- tuf-sync:index -->
 ## Take U Forward Topics
 
-**21 solved** · **12 topics**
+**22 solved** · **12 topics**
 
-Easy **11** · Medium **8** · Hard **2** · Unrated **0**
+Easy **11** · Medium **8** · Hard **2** · Unrated **1**
 
 ### Array
 
@@ -28,6 +28,7 @@ Easy **11** · Medium **8** · Hard **2** · Unrated **0**
 | [0279-first-and-last-occurrence](./0279-first-and-last-occurrence/) | Medium | 2 |
 | [0375-rearrange-array-elements-by-sign](./0375-rearrange-array-elements-by-sign/) | Easy | 1 |
 | [0706-intersection-of-two-sorted-arrays](./0706-intersection-of-two-sorted-arrays/) | Easy | 1 |
+| [0839-count-occurrences-in-a-sorted-array](./0839-count-occurrences-in-a-sorted-array/) | Unrated | 1 |
 | [0899-floor-and-ceil-in-sorted-array](./0899-floor-and-ceil-in-sorted-array/) | Medium | 1 |
 | [1020-merge-sorting](./1020-merge-sorting/) | Medium | 1 |
 | [1031-selection-sort](./1031-selection-sort/) | Easy | 1 |
@@ -38,6 +39,7 @@ Easy **11** · Medium **8** · Hard **2** · Unrated **0**
 | --- | --- | ---: |
 | [0255-search-insert-position](./0255-search-insert-position/) | Easy | 1 |
 | [0279-first-and-last-occurrence](./0279-first-and-last-occurrence/) | Medium | 2 |
+| [0839-count-occurrences-in-a-sorted-array](./0839-count-occurrences-in-a-sorted-array/) | Unrated | 1 |
 | [0899-floor-and-ceil-in-sorted-array](./0899-floor-and-ceil-in-sorted-array/) | Medium | 1 |
 
 ### Bit Manipulation
