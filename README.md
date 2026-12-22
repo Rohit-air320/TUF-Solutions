@@ -7,7 +7,7 @@ My accepted [Take U Forward](https://takeuforward.org/) solutions. Open a number
 
 **23 solved** · **12 topics**
 
-Easy **11** · Medium **9** · Hard **2** · Unrated **1**
+Easy **11** · Medium **10** · Hard **2** · Unrated **0**
 
 ### Array
 
@@ -17,7 +17,7 @@ Easy **11** · Medium **9** · Hard **2** · Unrated **1**
 | [0012-kadane-s-algorithm](./0012-kadane-s-algorithm/) | Medium | 1 |
 | [0034-set-matrix-zeroes](./0034-set-matrix-zeroes/) | Hard | 1 |
 | [0036-sort-an-array-of-0-s-1-s-and-2-s](./0036-sort-an-array-of-0-s-1-s-and-2-s/) | Medium | 1 |
-| [0046-search-in-rotated-sorted-array-i](./0046-search-in-rotated-sorted-array-i/) | Unrated | 1 |
+| [0046-search-in-rotated-sorted-array-i](./0046-search-in-rotated-sorted-array-i/) | Medium | 1 |
 | [0050-best-time-to-buy-and-sell-stock](./0050-best-time-to-buy-and-sell-stock/) | Easy | 1 |
 | [0063-single-number-i](./0063-single-number-i/) | Easy | 1 |
 | [0083-majority-element-i](./0083-majority-element-i/) | Easy | 1 |
@@ -38,7 +38,7 @@ Easy **11** · Medium **9** · Hard **2** · Unrated **1**
 
 | Problem | Difficulty | Approaches |
 | --- | --- | ---: |
-| [0046-search-in-rotated-sorted-array-i](./0046-search-in-rotated-sorted-array-i/) | Unrated | 1 |
+| [0046-search-in-rotated-sorted-array-i](./0046-search-in-rotated-sorted-array-i/) | Medium | 1 |
 | [0255-search-insert-position](./0255-search-insert-position/) | Easy | 1 |
 | [0279-first-and-last-occurrence](./0279-first-and-last-occurrence/) | Medium | 2 |
 | [0839-count-occurrences-in-a-sorted-array](./0839-count-occurrences-in-a-sorted-array/) | Medium | 1 |
