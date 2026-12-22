@@ -32,5 +32,7 @@
 <!-- tuf-sync:solutions -->
 ## Saved solutions
 
-- [0012-kadane-s-algorithm.cpp](./0012-kadane-s-algorithm.cpp)
+| Approach | Time | Space | Source |
+| --- | --- | --- | --- |
+| Version 1 · CPP | — | — | [0012-kadane-s-algorithm.cpp](./0012-kadane-s-algorithm.cpp) |
 <!-- /tuf-sync:solutions -->
