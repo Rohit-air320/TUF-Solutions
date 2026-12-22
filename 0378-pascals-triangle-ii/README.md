@@ -1,6 +1,6 @@
 <h2><a href="https://takeuforward.org/practice/dsa/pascals-triangle-ii">378. Pascal's Triangle II</a></h2>
 
-<h3>Unrated</h3>
+<h3>Medium</h3>
 
 <hr>
 
@@ -33,5 +33,7 @@
 <!-- tuf-sync:solutions -->
 ## Saved solutions
 
-- [0378-pascals-triangle-ii.cpp](./0378-pascals-triangle-ii.cpp)
+| Approach | Time | Space | Source |
+| --- | --- | --- | --- |
+| Version 1 · CPP | — | — | [0378-pascals-triangle-ii.cpp](./0378-pascals-triangle-ii.cpp) |
 <!-- /tuf-sync:solutions -->
