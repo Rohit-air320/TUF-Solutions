@@ -177,6 +177,7 @@
       ],
       "practice": "https://takeuforward.org/practice/dsa/first-and-last-occurrence",
       "files": [
+        "0279-first-and-last-occurrence-2.cpp",
         "0279-first-and-last-occurrence.cpp"
       ]
     },
