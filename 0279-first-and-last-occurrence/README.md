@@ -1,6 +1,6 @@
 <h2><a href="https://takeuforward.org/practice/dsa/first-and-last-occurrence">279. First and last occurrence</a></h2>
 
-<h3>Unrated</h3>
+<h3>Medium</h3>
 
 <hr>
 
@@ -23,5 +23,6 @@
 <!-- tuf-sync:solutions -->
 ## Saved solutions
 
+- [0279-first-and-last-occurrence-2.cpp](./0279-first-and-last-occurrence-2.cpp)
 - [0279-first-and-last-occurrence.cpp](./0279-first-and-last-occurrence.cpp)
 <!-- /tuf-sync:solutions -->
