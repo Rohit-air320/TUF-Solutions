@@ -1,6 +1,6 @@
 <h2><a href="https://takeuforward.org/practice/dsa/find-the-repeating-and-missing-number">138. Find the repeating and missing number</a></h2>
 
-<h3>Unrated</h3>
+<h3>Hard</h3>
 
 <hr>
 
@@ -29,5 +29,7 @@
 <!-- tuf-sync:solutions -->
 ## Saved solutions
 
-- [0138-find-the-repeating-and-missing-number.cpp](./0138-find-the-repeating-and-missing-number.cpp)
+| Approach | Time | Space | Source |
+| --- | --- | --- | --- |
+| Version 1 · CPP | — | — | [0138-find-the-repeating-and-missing-number.cpp](./0138-find-the-repeating-and-missing-number.cpp) |
 <!-- /tuf-sync:solutions -->
