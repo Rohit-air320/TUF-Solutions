@@ -32,5 +32,7 @@
 <!-- tuf-sync:solutions -->
 ## Saved solutions
 
-- [0063-single-number-i.cpp](./0063-single-number-i.cpp)
+| Approach | Time | Space | Source |
+| --- | --- | --- | --- |
+| Version 1 · CPP | — | — | [0063-single-number-i.cpp](./0063-single-number-i.cpp) |
 <!-- /tuf-sync:solutions -->
