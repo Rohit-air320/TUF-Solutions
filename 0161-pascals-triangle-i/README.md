@@ -39,6 +39,8 @@
 <!-- tuf-sync:solutions -->
 ## Saved solutions
 
-- [0161-pascals-triangle-i-2.cpp](./0161-pascals-triangle-i-2.cpp)
-- [0161-pascals-triangle-i.cpp](./0161-pascals-triangle-i.cpp)
+| Approach | Time | Space | Source |
+| --- | --- | --- | --- |
+| Version 1 · CPP | — | — | [0161-pascals-triangle-i.cpp](./0161-pascals-triangle-i.cpp) |
+| Version 2 · CPP | — | — | [0161-pascals-triangle-i-2.cpp](./0161-pascals-triangle-i-2.cpp) |
 <!-- /tuf-sync:solutions -->
