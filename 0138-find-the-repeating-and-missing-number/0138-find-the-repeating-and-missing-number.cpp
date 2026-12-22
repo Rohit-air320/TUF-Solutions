@@ -1,4 +1,7 @@
-indMissingRepeatingNumbers(vector<int> nums) {
+class Solution {
+public:
+    //optimla Solution for this using maths 
+    vector<int> findMissingRepeatingNumbers(vector<int> nums) {
         long long n = nums.size();
         long long sn = (n* (n+1)) / 2;
         long long s2n = (n * (n+1) * (2*n+1)) / 6;
