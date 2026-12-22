@@ -26,5 +26,5 @@
 | Approach | Time | Space | Source |
 | --- | --- | --- | --- |
 | Version 1 · CPP | — | — | [0279-first-and-last-occurrence.cpp](./0279-first-and-last-occurrence.cpp) |
-| Version 2 · CPP | — | — | [0279-first-and-last-occurrence-2.cpp](./0279-first-and-last-occurrence-2.cpp) |
+| Lower and upper bounds | O(log n) | O(1) | [0279-first-and-last-occurrence-2.cpp](./0279-first-and-last-occurrence-2.cpp) |
 <!-- /tuf-sync:solutions -->
