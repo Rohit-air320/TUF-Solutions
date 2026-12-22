@@ -33,5 +33,7 @@
 <!-- tuf-sync:solutions -->
 ## Saved solutions
 
-- [0036-sort-an-array-of-0-s-1-s-and-2-s.cpp](./0036-sort-an-array-of-0-s-1-s-and-2-s.cpp)
+| Approach | Time | Space | Source |
+| --- | --- | --- | --- |
+| Version 1 · CPP | — | — | [0036-sort-an-array-of-0-s-1-s-and-2-s.cpp](./0036-sort-an-array-of-0-s-1-s-and-2-s.cpp) |
 <!-- /tuf-sync:solutions -->
