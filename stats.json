@@ -162,7 +162,8 @@
       "difficulty": "Easy",
       "ratingSource": "Manual",
       "topics": [
-        "Array"
+        "Array",
+        "Binary Search"
       ],
       "practice": "https://takeuforward.org/practice/dsa/search-insert-position",
       "files": [
@@ -173,7 +174,8 @@
       "difficulty": "Medium",
       "ratingSource": "Manual",
       "topics": [
-        "Array"
+        "Array",
+        "Binary Search"
       ],
       "practice": "https://takeuforward.org/practice/dsa/first-and-last-occurrence",
       "files": [
@@ -219,7 +221,8 @@
       "difficulty": "Medium",
       "ratingSource": "Manual",
       "topics": [
-        "Array"
+        "Array",
+        "Binary Search"
       ],
       "practice": "https://takeuforward.org/practice/dsa/floor-and-ceil-in-sorted-array",
       "files": [
