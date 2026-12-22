@@ -181,7 +181,14 @@
       "files": [
         "0279-first-and-last-occurrence-2.cpp",
         "0279-first-and-last-occurrence.cpp"
-      ]
+      ],
+      "approaches": {
+        "0279-first-and-last-occurrence-2.cpp": {
+          "name": "Lower and upper bounds",
+          "time": "O(log n)",
+          "space": "O(1)"
+        }
+      }
     },
     "0375-rearrange-array-elements-by-sign": {
       "difficulty": "Easy",
