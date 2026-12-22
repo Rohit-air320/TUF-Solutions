@@ -52,5 +52,7 @@ For the final merge, compare the first unused values. Take 1, then 3, then 4, th
 <!-- tuf-sync:solutions -->
 ## Saved solutions
 
-- [1020-merge-sorting.cpp](./1020-merge-sorting.cpp)
+| Approach | Time | Space | Source |
+| --- | --- | --- | --- |
+| Version 1 · CPP | — | — | [1020-merge-sorting.cpp](./1020-merge-sorting.cpp) |
 <!-- /tuf-sync:solutions -->
