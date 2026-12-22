@@ -32,5 +32,7 @@
 <!-- tuf-sync:solutions -->
 ## Saved solutions
 
-- [0001-two-sum.cpp](./0001-two-sum.cpp)
+| Approach | Time | Space | Source |
+| --- | --- | --- | --- |
+| Version 1 · CPP | — | — | [0001-two-sum.cpp](./0001-two-sum.cpp) |
 <!-- /tuf-sync:solutions -->
