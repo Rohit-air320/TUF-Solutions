@@ -1,6 +1,6 @@
 <h2><a href="https://takeuforward.org/practice/dsa/set-matrix-zeroes">34. Set Matrix Zeroes</a></h2>
 
-<h3>Unrated</h3>
+<h3>Hard</h3>
 
 <hr>
 
@@ -25,5 +25,7 @@
 <!-- tuf-sync:solutions -->
 ## Saved solutions
 
-- [0034-set-matrix-zeroes.cpp](./0034-set-matrix-zeroes.cpp)
+| Approach | Time | Space | Source |
+| --- | --- | --- | --- |
+| Version 1 · CPP | — | — | [0034-set-matrix-zeroes.cpp](./0034-set-matrix-zeroes.cpp) |
 <!-- /tuf-sync:solutions -->
