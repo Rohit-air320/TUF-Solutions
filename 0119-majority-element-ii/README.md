@@ -25,7 +25,9 @@
 <!-- tuf-sync:solutions -->
 ## Saved solutions
 
-- [0119-majority-element-ii-2.cpp](./0119-majority-element-ii-2.cpp)
-- [0119-majority-element-ii-3.cpp](./0119-majority-element-ii-3.cpp)
-- [0119-majority-element-ii.cpp](./0119-majority-element-ii.cpp)
+| Approach | Time | Space | Source |
+| --- | --- | --- | --- |
+| Version 1 · CPP | — | — | [0119-majority-element-ii.cpp](./0119-majority-element-ii.cpp) |
+| Version 2 · CPP | — | — | [0119-majority-element-ii-2.cpp](./0119-majority-element-ii-2.cpp) |
+| Version 3 · CPP | — | — | [0119-majority-element-ii-3.cpp](./0119-majority-element-ii-3.cpp) |
 <!-- /tuf-sync:solutions -->
