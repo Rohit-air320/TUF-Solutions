@@ -1,6 +1,6 @@
 <h2><a href="https://takeuforward.org/practice/dsa/count-occurrences-in-a-sorted-array">839. Count Occurrences in a Sorted Array</a></h2>
 
-<h3>Unrated</h3>
+<h3>Medium</h3>
 
 <hr>
 
