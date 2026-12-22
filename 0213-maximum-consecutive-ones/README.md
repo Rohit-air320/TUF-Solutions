@@ -31,5 +31,7 @@
 <!-- tuf-sync:solutions -->
 ## Saved solutions
 
-- [0213-maximum-consecutive-ones.cpp](./0213-maximum-consecutive-ones.cpp)
+| Approach | Time | Space | Source |
+| --- | --- | --- | --- |
+| Version 1 · CPP | — | — | [0213-maximum-consecutive-ones.cpp](./0213-maximum-consecutive-ones.cpp) |
 <!-- /tuf-sync:solutions -->
