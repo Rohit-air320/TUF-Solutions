@@ -33,5 +33,7 @@
 <!-- tuf-sync:solutions -->
 ## Saved solutions
 
-- [0116-find-missing-number.cpp](./0116-find-missing-number.cpp)
+| Approach | Time | Space | Source |
+| --- | --- | --- | --- |
+| Version 1 · CPP | — | — | [0116-find-missing-number.cpp](./0116-find-missing-number.cpp) |
 <!-- /tuf-sync:solutions -->
