@@ -32,5 +32,7 @@
 <!-- tuf-sync:solutions -->
 ## Saved solutions
 
-- [0375-rearrange-array-elements-by-sign.cpp](./0375-rearrange-array-elements-by-sign.cpp)
+| Approach | Time | Space | Source |
+| --- | --- | --- | --- |
+| Version 1 · CPP | — | — | [0375-rearrange-array-elements-by-sign.cpp](./0375-rearrange-array-elements-by-sign.cpp) |
 <!-- /tuf-sync:solutions -->
