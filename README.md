@@ -7,7 +7,7 @@ My accepted [Take U Forward](https://takeuforward.org/) solutions. Open a number
 
 **24 solved** · **12 topics**
 
-Easy **11** · Medium **10** · Hard **2** · Unrated **1**
+Easy **11** · Medium **11** · Hard **2** · Unrated **0**
 
 ### Array
 
@@ -21,7 +21,7 @@ Easy **11** · Medium **10** · Hard **2** · Unrated **1**
 | [0050-best-time-to-buy-and-sell-stock](./0050-best-time-to-buy-and-sell-stock/) | Easy | 1 |
 | [0063-single-number-i](./0063-single-number-i/) | Easy | 1 |
 | [0083-majority-element-i](./0083-majority-element-i/) | Easy | 1 |
-| [0112-search-in-rotated-sorted-array-2](./0112-search-in-rotated-sorted-array-2/) | Unrated | 1 |
+| [0112-search-in-rotated-sorted-array-2](./0112-search-in-rotated-sorted-array-2/) | Medium | 1 |
 | [0116-find-missing-number](./0116-find-missing-number/) | Easy | 1 |
 | [0119-majority-element-ii](./0119-majority-element-ii/) | Medium | 3 |
 | [0138-find-the-repeating-and-missing-number](./0138-find-the-repeating-and-missing-number/) | Hard | 1 |
@@ -40,7 +40,7 @@ Easy **11** · Medium **10** · Hard **2** · Unrated **1**
 | Problem | Difficulty | Approaches |
 | --- | --- | ---: |
 | [0046-search-in-rotated-sorted-array-i](./0046-search-in-rotated-sorted-array-i/) | Medium | 1 |
-| [0112-search-in-rotated-sorted-array-2](./0112-search-in-rotated-sorted-array-2/) | Unrated | 1 |
+| [0112-search-in-rotated-sorted-array-2](./0112-search-in-rotated-sorted-array-2/) | Medium | 1 |
 | [0255-search-insert-position](./0255-search-insert-position/) | Easy | 1 |
 | [0279-first-and-last-occurrence](./0279-first-and-last-occurrence/) | Medium | 2 |
 | [0839-count-occurrences-in-a-sorted-array](./0839-count-occurrences-in-a-sorted-array/) | Medium | 1 |
