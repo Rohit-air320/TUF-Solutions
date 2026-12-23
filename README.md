@@ -7,7 +7,7 @@ My accepted [Take U Forward](https://takeuforward.org/) solutions. Open a number
 
 **29 solved** · **13 topics**
 
-Easy **11** · Medium **15** · Hard **2** · Unrated **1**
+Easy **11** · Medium **16** · Hard **2** · Unrated **0**
 
 ### Array
 
@@ -112,7 +112,7 @@ Easy **11** · Medium **15** · Hard **2** · Unrated **1**
 
 | Problem | Difficulty | Approaches |
 | --- | --- | ---: |
-| [0786-find-square-root-of-a-number](./0786-find-square-root-of-a-number/) | Unrated | 1 |
+| [0786-find-square-root-of-a-number](./0786-find-square-root-of-a-number/) | Medium | 1 |
 
 ### Sorting
 
