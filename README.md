@@ -7,7 +7,7 @@ My accepted [Take U Forward](https://takeuforward.org/) solutions. Open a number
 
 **25 solved** · **12 topics**
 
-Easy **11** · Medium **11** · Hard **2** · Unrated **1**
+Easy **11** · Medium **12** · Hard **2** · Unrated **0**
 
 ### Array
 
@@ -19,7 +19,7 @@ Easy **11** · Medium **11** · Hard **2** · Unrated **1**
 | [0036-sort-an-array-of-0-s-1-s-and-2-s](./0036-sort-an-array-of-0-s-1-s-and-2-s/) | Medium | 1 |
 | [0046-search-in-rotated-sorted-array-i](./0046-search-in-rotated-sorted-array-i/) | Medium | 1 |
 | [0050-best-time-to-buy-and-sell-stock](./0050-best-time-to-buy-and-sell-stock/) | Easy | 1 |
-| [0062-find-minimum-in-rotated-sorted-array](./0062-find-minimum-in-rotated-sorted-array/) | Unrated | 1 |
+| [0062-find-minimum-in-rotated-sorted-array](./0062-find-minimum-in-rotated-sorted-array/) | Medium | 1 |
 | [0063-single-number-i](./0063-single-number-i/) | Easy | 1 |
 | [0083-majority-element-i](./0083-majority-element-i/) | Easy | 1 |
 | [0112-search-in-rotated-sorted-array-2](./0112-search-in-rotated-sorted-array-2/) | Medium | 1 |
