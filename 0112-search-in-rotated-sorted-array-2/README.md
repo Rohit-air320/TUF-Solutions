@@ -1,6 +1,6 @@
 <h2><a href="https://takeuforward.org/practice/dsa/search-in-rotated-sorted-array-2">112. Search in rotated sorted array-II</a></h2>
 
-<h3>Unrated</h3>
+<h3>Medium</h3>
 
 <hr>
 
