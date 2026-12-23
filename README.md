@@ -5,9 +5,9 @@ My accepted [Take U Forward](https://takeuforward.org/) solutions. Open a number
 <!-- tuf-sync:index -->
 ## Take U Forward Topics
 
-**28 solved** · **12 topics**
+**29 solved** · **13 topics**
 
-Easy **11** · Medium **15** · Hard **2** · Unrated **0**
+Easy **11** · Medium **15** · Hard **2** · Unrated **1**
 
 ### Array
 
@@ -107,6 +107,12 @@ Easy **11** · Medium **15** · Hard **2** · Unrated **0**
 | [0161-pascals-triangle-i](./0161-pascals-triangle-i/) | Easy | 2 |
 | [0378-pascals-triangle-ii](./0378-pascals-triangle-ii/) | Medium | 1 |
 | [0945-pascals-triangle-iii](./0945-pascals-triangle-iii/) | Medium | 1 |
+
+### Practice
+
+| Problem | Difficulty | Approaches |
+| --- | --- | ---: |
+| [0786-find-square-root-of-a-number](./0786-find-square-root-of-a-number/) | Unrated | 1 |
 
 ### Sorting
 
