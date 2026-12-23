@@ -4,9 +4,9 @@
     "Easy": 11,
     "Medium": 15,
     "Hard": 2,
-    "Unrated": 0
+    "Unrated": 1
   },
-  "solved": 28,
+  "solved": 29,
   "problems": {
     "0001-two-sum": {
       "difficulty": "Easy",
@@ -296,6 +296,17 @@
       "practice": "https://takeuforward.org/practice/dsa/find-out-how-many-times-the-array-is-rotated",
       "files": [
         "0765-find-out-how-many-times-the-array-is-rotated.cpp"
+      ]
+    },
+    "0786-find-square-root-of-a-number": {
+      "difficulty": "Unrated",
+      "ratingSource": "Unrated",
+      "topics": [
+        "Practice"
+      ],
+      "practice": "https://takeuforward.org/practice/dsa/find-square-root-of-a-number",
+      "files": [
+        "0786-find-square-root-of-a-number.cpp"
       ]
     },
     "0839-count-occurrences-in-a-sorted-array": {
