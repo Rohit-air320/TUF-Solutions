@@ -5,9 +5,9 @@ My accepted [Take U Forward](https://takeuforward.org/) solutions. Open a number
 <!-- tuf-sync:index -->
 ## Take U Forward Topics
 
-**27 solved** · **12 topics**
+**28 solved** · **12 topics**
 
-Easy **11** · Medium **14** · Hard **2** · Unrated **0**
+Easy **11** · Medium **14** · Hard **2** · Unrated **1**
 
 ### Array
 
@@ -25,6 +25,7 @@ Easy **11** · Medium **14** · Hard **2** · Unrated **0**
 | [0112-search-in-rotated-sorted-array-2](./0112-search-in-rotated-sorted-array-2/) | Medium | 1 |
 | [0116-find-missing-number](./0116-find-missing-number/) | Easy | 1 |
 | [0119-majority-element-ii](./0119-majority-element-ii/) | Medium | 3 |
+| [0129-find-peak-element](./0129-find-peak-element/) | Unrated | 1 |
 | [0138-find-the-repeating-and-missing-number](./0138-find-the-repeating-and-missing-number/) | Hard | 1 |
 | [0213-maximum-consecutive-ones](./0213-maximum-consecutive-ones/) | Easy | 1 |
 | [0224-single-element-in-sorted-array](./0224-single-element-in-sorted-array/) | Medium | 1 |
@@ -44,6 +45,7 @@ Easy **11** · Medium **14** · Hard **2** · Unrated **0**
 | --- | --- | ---: |
 | [0046-search-in-rotated-sorted-array-i](./0046-search-in-rotated-sorted-array-i/) | Medium | 1 |
 | [0112-search-in-rotated-sorted-array-2](./0112-search-in-rotated-sorted-array-2/) | Medium | 1 |
+| [0129-find-peak-element](./0129-find-peak-element/) | Unrated | 1 |
 | [0255-search-insert-position](./0255-search-insert-position/) | Easy | 1 |
 | [0279-first-and-last-occurrence](./0279-first-and-last-occurrence/) | Medium | 2 |
 | [0839-count-occurrences-in-a-sorted-array](./0839-count-occurrences-in-a-sorted-array/) | Medium | 1 |
