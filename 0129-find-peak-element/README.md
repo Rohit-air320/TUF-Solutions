@@ -1,6 +1,6 @@
 <h2><a href="https://takeuforward.org/practice/dsa/find-peak-element">129. Find peak element</a></h2>
 
-<h3>Unrated</h3>
+<h3>Medium</h3>
 
 <hr>
 
