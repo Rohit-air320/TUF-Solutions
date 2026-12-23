@@ -4,9 +4,9 @@
     "Easy": 11,
     "Medium": 13,
     "Hard": 2,
-    "Unrated": 0
+    "Unrated": 1
   },
-  "solved": 26,
+  "solved": 27,
   "problems": {
     "0001-two-sum": {
       "difficulty": "Easy",
@@ -191,6 +191,17 @@
       "practice": "https://takeuforward.org/practice/dsa/maximum-consecutive-ones",
       "files": [
         "0213-maximum-consecutive-ones.cpp"
+      ]
+    },
+    "0224-single-element-in-sorted-array": {
+      "difficulty": "Unrated",
+      "ratingSource": "Unrated",
+      "topics": [
+        "Array"
+      ],
+      "practice": "https://takeuforward.org/practice/dsa/single-element-in-sorted-array",
+      "files": [
+        "0224-single-element-in-sorted-array.cpp"
       ]
     },
     "0255-search-insert-position": {
