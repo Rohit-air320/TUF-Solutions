@@ -1,6 +1,6 @@
 <h2><a href="https://takeuforward.org/practice/dsa/find-out-how-many-times-the-array-is-rotated">765. Find out how many times the array is rotated</a></h2>
 
-<h3>Unrated</h3>
+<h3>Medium</h3>
 
 <hr>
 
