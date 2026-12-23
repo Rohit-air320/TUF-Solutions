@@ -4,9 +4,9 @@
     "Easy": 11,
     "Medium": 11,
     "Hard": 2,
-    "Unrated": 0
+    "Unrated": 1
   },
-  "solved": 24,
+  "solved": 25,
   "problems": {
     "0001-two-sum": {
       "difficulty": "Easy",
@@ -81,6 +81,17 @@
       "practice": "https://takeuforward.org/practice/dsa/best-time-to-buy-and-sell-stock",
       "files": [
         "0050-best-time-to-buy-and-sell-stock.cpp"
+      ]
+    },
+    "0062-find-minimum-in-rotated-sorted-array": {
+      "difficulty": "Unrated",
+      "ratingSource": "Unrated",
+      "topics": [
+        "Array"
+      ],
+      "practice": "https://takeuforward.org/practice/dsa/find-minimum-in-rotated-sorted-array",
+      "files": [
+        "0062-find-minimum-in-rotated-sorted-array.cpp"
       ]
     },
     "0063-single-number-i": {
