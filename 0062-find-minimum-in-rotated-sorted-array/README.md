@@ -1,6 +1,6 @@
 <h2><a href="https://takeuforward.org/practice/dsa/find-minimum-in-rotated-sorted-array">62. Find minimum in Rotated Sorted Array</a></h2>
 
-<h3>Unrated</h3>
+<h3>Medium</h3>
 
 <hr>
 
