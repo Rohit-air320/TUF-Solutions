@@ -5,9 +5,9 @@ My accepted [Take U Forward](https://takeuforward.org/) solutions. Open a number
 <!-- tuf-sync:index -->
 ## Take U Forward Topics
 
-**26 solved** · **12 topics**
+**27 solved** · **12 topics**
 
-Easy **11** · Medium **13** · Hard **2** · Unrated **0**
+Easy **11** · Medium **13** · Hard **2** · Unrated **1**
 
 ### Array
 
@@ -27,6 +27,7 @@ Easy **11** · Medium **13** · Hard **2** · Unrated **0**
 | [0119-majority-element-ii](./0119-majority-element-ii/) | Medium | 3 |
 | [0138-find-the-repeating-and-missing-number](./0138-find-the-repeating-and-missing-number/) | Hard | 1 |
 | [0213-maximum-consecutive-ones](./0213-maximum-consecutive-ones/) | Easy | 1 |
+| [0224-single-element-in-sorted-array](./0224-single-element-in-sorted-array/) | Unrated | 1 |
 | [0255-search-insert-position](./0255-search-insert-position/) | Easy | 1 |
 | [0279-first-and-last-occurrence](./0279-first-and-last-occurrence/) | Medium | 2 |
 | [0375-rearrange-array-elements-by-sign](./0375-rearrange-array-elements-by-sign/) | Easy | 1 |
