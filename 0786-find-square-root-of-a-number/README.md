@@ -1,6 +1,6 @@
 <h2><a href="https://takeuforward.org/practice/dsa/find-square-root-of-a-number">786. Find square root of a number</a></h2>
 
-<h3>Unrated</h3>
+<h3>Medium</h3>
 
 <hr>
 
