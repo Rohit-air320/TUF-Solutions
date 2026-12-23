@@ -4,9 +4,9 @@
     "Easy": 11,
     "Medium": 14,
     "Hard": 2,
-    "Unrated": 0
+    "Unrated": 1
   },
-  "solved": 27,
+  "solved": 28,
   "problems": {
     "0001-two-sum": {
       "difficulty": "Easy",
@@ -156,6 +156,18 @@
         "0119-majority-element-ii-2.cpp",
         "0119-majority-element-ii-3.cpp",
         "0119-majority-element-ii.cpp"
+      ]
+    },
+    "0129-find-peak-element": {
+      "difficulty": "Unrated",
+      "ratingSource": "Unrated",
+      "topics": [
+        "Array",
+        "Binary Search"
+      ],
+      "practice": "https://takeuforward.org/practice/dsa/find-peak-element",
+      "files": [
+        "0129-find-peak-element.cpp"
       ]
     },
     "0138-find-the-repeating-and-missing-number": {
