@@ -5,9 +5,9 @@ My accepted [Take U Forward](https://takeuforward.org/) solutions. Open a number
 <!-- tuf-sync:index -->
 ## Take U Forward Topics
 
-**25 solved** · **12 topics**
+**26 solved** · **12 topics**
 
-Easy **11** · Medium **12** · Hard **2** · Unrated **0**
+Easy **11** · Medium **12** · Hard **2** · Unrated **1**
 
 ### Array
 
@@ -31,6 +31,7 @@ Easy **11** · Medium **12** · Hard **2** · Unrated **0**
 | [0279-first-and-last-occurrence](./0279-first-and-last-occurrence/) | Medium | 2 |
 | [0375-rearrange-array-elements-by-sign](./0375-rearrange-array-elements-by-sign/) | Easy | 1 |
 | [0706-intersection-of-two-sorted-arrays](./0706-intersection-of-two-sorted-arrays/) | Easy | 1 |
+| [0765-find-out-how-many-times-the-array-is-rotated](./0765-find-out-how-many-times-the-array-is-rotated/) | Unrated | 1 |
 | [0839-count-occurrences-in-a-sorted-array](./0839-count-occurrences-in-a-sorted-array/) | Medium | 1 |
 | [0899-floor-and-ceil-in-sorted-array](./0899-floor-and-ceil-in-sorted-array/) | Medium | 1 |
 | [1020-merge-sorting](./1020-merge-sorting/) | Medium | 1 |
