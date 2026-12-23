@@ -4,9 +4,9 @@
     "Easy": 11,
     "Medium": 10,
     "Hard": 2,
-    "Unrated": 0
+    "Unrated": 1
   },
-  "solved": 23,
+  "solved": 24,
   "problems": {
     "0001-two-sum": {
       "difficulty": "Easy",
@@ -106,6 +106,18 @@
       "practice": "https://takeuforward.org/practice/dsa/majority-element-i",
       "files": [
         "0083-majority-element-i.cpp"
+      ]
+    },
+    "0112-search-in-rotated-sorted-array-2": {
+      "difficulty": "Unrated",
+      "ratingSource": "Unrated",
+      "topics": [
+        "Array",
+        "Binary Search"
+      ],
+      "practice": "https://takeuforward.org/practice/dsa/search-in-rotated-sorted-array-2",
+      "files": [
+        "0112-search-in-rotated-sorted-array-2.cpp"
       ]
     },
     "0116-find-missing-number": {
