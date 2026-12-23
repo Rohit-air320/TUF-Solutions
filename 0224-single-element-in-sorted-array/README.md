@@ -1,6 +1,6 @@
 <h2><a href="https://takeuforward.org/practice/dsa/single-element-in-sorted-array">224. Single element in sorted array</a></h2>
 
-<h3>Unrated</h3>
+<h3>Medium</h3>
 
 <hr>
 
