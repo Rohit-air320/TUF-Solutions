@@ -1,6 +1,6 @@
 <h2><a href="https://takeuforward.org/practice/dsa/find-the-smallest-divisor">340. Find the smallest divisor</a></h2>
 
-<h3>Unrated</h3>
+<h3>Hard</h3>
 
 <hr>
 
