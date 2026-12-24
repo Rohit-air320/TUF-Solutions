@@ -4,9 +4,9 @@
     "Easy": 11,
     "Medium": 16,
     "Hard": 2,
-    "Unrated": 0
+    "Unrated": 1
   },
-  "solved": 29,
+  "solved": 30,
   "problems": {
     "0001-two-sum": {
       "difficulty": "Easy",
@@ -117,6 +117,17 @@
       "practice": "https://takeuforward.org/practice/dsa/majority-element-i",
       "files": [
         "0083-majority-element-i.cpp"
+      ]
+    },
+    "0091-koko-eating-bananas": {
+      "difficulty": "Unrated",
+      "ratingSource": "Unrated",
+      "topics": [
+        "Binary Search"
+      ],
+      "practice": "https://takeuforward.org/practice/dsa/koko-eating-bananas",
+      "files": [
+        "0091-koko-eating-bananas.cpp"
       ]
     },
     "0112-search-in-rotated-sorted-array-2": {
