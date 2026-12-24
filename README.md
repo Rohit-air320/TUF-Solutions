@@ -112,7 +112,7 @@ Easy **11** · Medium **16** · Hard **2** · Unrated **0**
 
 | Problem | Difficulty | Approaches |
 | --- | --- | ---: |
-| [0786-find-square-root-of-a-number](./0786-find-square-root-of-a-number/) | Medium | 1 |
+| [0786-find-square-root-of-a-number](./0786-find-square-root-of-a-number/) | Medium | 2 |
 
 ### Sorting
 
