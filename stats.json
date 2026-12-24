@@ -3,8 +3,8 @@
   "difficultyTotals": {
     "Easy": 11,
     "Medium": 16,
-    "Hard": 2,
-    "Unrated": 1
+    "Hard": 3,
+    "Unrated": 0
   },
   "solved": 30,
   "problems": {
@@ -120,8 +120,8 @@
       ]
     },
     "0091-koko-eating-bananas": {
-      "difficulty": "Unrated",
-      "ratingSource": "Unrated",
+      "difficulty": "Hard",
+      "ratingSource": "Manual",
       "topics": [
         "Binary Search"
       ],
