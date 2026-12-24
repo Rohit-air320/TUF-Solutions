@@ -1,6 +1,6 @@
 <h2><a href="https://takeuforward.org/practice/dsa/koko-eating-bananas">91. Koko eating bananas</a></h2>
 
-<h3>Unrated</h3>
+<h3>Hard</h3>
 
 <hr>
 
