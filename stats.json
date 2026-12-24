@@ -4,9 +4,9 @@
     "Easy": 11,
     "Medium": 16,
     "Hard": 4,
-    "Unrated": 0
+    "Unrated": 1
   },
-  "solved": 31,
+  "solved": 32,
   "problems": {
     "0001-two-sum": {
       "difficulty": "Easy",
@@ -274,6 +274,17 @@
       "practice": "https://takeuforward.org/practice/dsa/find-the-smallest-divisor",
       "files": [
         "0340-find-the-smallest-divisor.cpp"
+      ]
+    },
+    "0354-minimum-days-to-make-m-bouquets": {
+      "difficulty": "Unrated",
+      "ratingSource": "Unrated",
+      "topics": [
+        "Array"
+      ],
+      "practice": "https://takeuforward.org/practice/dsa/minimum-days-to-make-m-bouquets",
+      "files": [
+        "0354-minimum-days-to-make-m-bouquets.cpp"
       ]
     },
     "0375-rearrange-array-elements-by-sign": {
