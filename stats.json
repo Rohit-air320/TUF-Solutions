@@ -4,9 +4,9 @@
     "Easy": 11,
     "Medium": 16,
     "Hard": 3,
-    "Unrated": 0
+    "Unrated": 1
   },
-  "solved": 30,
+  "solved": 31,
   "problems": {
     "0001-two-sum": {
       "difficulty": "Easy",
@@ -263,6 +263,18 @@
           "space": "O(1)"
         }
       }
+    },
+    "0340-find-the-smallest-divisor": {
+      "difficulty": "Unrated",
+      "ratingSource": "Unrated",
+      "topics": [
+        "Array",
+        "Math"
+      ],
+      "practice": "https://takeuforward.org/practice/dsa/find-the-smallest-divisor",
+      "files": [
+        "0340-find-the-smallest-divisor.cpp"
+      ]
     },
     "0375-rearrange-array-elements-by-sign": {
       "difficulty": "Easy",
