@@ -34,4 +34,5 @@
 | Approach | Time | Space | Source |
 | --- | --- | --- | --- |
 | Version 1 · CPP | — | — | [0786-find-square-root-of-a-number.cpp](./0786-find-square-root-of-a-number.cpp) |
+| Version 2 · CPP | — | — | [0786-find-square-root-of-a-number-2.cpp](./0786-find-square-root-of-a-number-2.cpp) |
 <!-- /tuf-sync:solutions -->
