@@ -3,8 +3,8 @@
   "difficultyTotals": {
     "Easy": 11,
     "Medium": 16,
-    "Hard": 4,
-    "Unrated": 1
+    "Hard": 5,
+    "Unrated": 0
   },
   "solved": 32,
   "problems": {
@@ -277,8 +277,8 @@
       ]
     },
     "0354-minimum-days-to-make-m-bouquets": {
-      "difficulty": "Unrated",
-      "ratingSource": "Unrated",
+      "difficulty": "Hard",
+      "ratingSource": "Manual",
       "topics": [
         "Array"
       ],
