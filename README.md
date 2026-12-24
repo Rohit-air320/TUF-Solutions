@@ -32,7 +32,6 @@ Easy **11** · Medium **16** · Hard **5** · Unrated **0**
 | [0255-search-insert-position](./0255-search-insert-position/) | Easy | 1 |
 | [0279-first-and-last-occurrence](./0279-first-and-last-occurrence/) | Medium | 2 |
 | [0340-find-the-smallest-divisor](./0340-find-the-smallest-divisor/) | Hard | 1 |
-| [0354-minimum-days-to-make-m-bouquets](./0354-minimum-days-to-make-m-bouquets/) | Hard | 1 |
 | [0375-rearrange-array-elements-by-sign](./0375-rearrange-array-elements-by-sign/) | Easy | 1 |
 | [0706-intersection-of-two-sorted-arrays](./0706-intersection-of-two-sorted-arrays/) | Easy | 1 |
 | [0765-find-out-how-many-times-the-array-is-rotated](./0765-find-out-how-many-times-the-array-is-rotated/) | Medium | 1 |
@@ -51,6 +50,7 @@ Easy **11** · Medium **16** · Hard **5** · Unrated **0**
 | [0129-find-peak-element](./0129-find-peak-element/) | Medium | 1 |
 | [0255-search-insert-position](./0255-search-insert-position/) | Easy | 1 |
 | [0279-first-and-last-occurrence](./0279-first-and-last-occurrence/) | Medium | 2 |
+| [0354-minimum-days-to-make-m-bouquets](./0354-minimum-days-to-make-m-bouquets/) | Hard | 1 |
 | [0839-count-occurrences-in-a-sorted-array](./0839-count-occurrences-in-a-sorted-array/) | Medium | 1 |
 | [0899-floor-and-ceil-in-sorted-array](./0899-floor-and-ceil-in-sorted-array/) | Medium | 1 |
 
