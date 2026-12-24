@@ -7,7 +7,7 @@ My accepted [Take U Forward](https://takeuforward.org/) solutions. Open a number
 
 **30 solved** · **13 topics**
 
-Easy **11** · Medium **16** · Hard **2** · Unrated **1**
+Easy **11** · Medium **16** · Hard **3** · Unrated **0**
 
 ### Array
 
@@ -44,7 +44,7 @@ Easy **11** · Medium **16** · Hard **2** · Unrated **1**
 | Problem | Difficulty | Approaches |
 | --- | --- | ---: |
 | [0046-search-in-rotated-sorted-array-i](./0046-search-in-rotated-sorted-array-i/) | Medium | 1 |
-| [0091-koko-eating-bananas](./0091-koko-eating-bananas/) | Unrated | 1 |
+| [0091-koko-eating-bananas](./0091-koko-eating-bananas/) | Hard | 1 |
 | [0112-search-in-rotated-sorted-array-2](./0112-search-in-rotated-sorted-array-2/) | Medium | 1 |
 | [0129-find-peak-element](./0129-find-peak-element/) | Medium | 1 |
 | [0255-search-insert-position](./0255-search-insert-position/) | Easy | 1 |
