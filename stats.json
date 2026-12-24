@@ -306,6 +306,7 @@
       ],
       "practice": "https://takeuforward.org/practice/dsa/find-square-root-of-a-number",
       "files": [
+        "0786-find-square-root-of-a-number-2.cpp",
         "0786-find-square-root-of-a-number.cpp"
       ]
     },
