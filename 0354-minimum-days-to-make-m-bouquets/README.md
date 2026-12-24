@@ -1,6 +1,6 @@
 <h2><a href="https://takeuforward.org/practice/dsa/minimum-days-to-make-m-bouquets">354. Minimum days to make M bouquets</a></h2>
 
-<h3>Unrated</h3>
+<h3>Hard</h3>
 
 <hr>
 
