@@ -4,9 +4,9 @@
     "Easy": 11,
     "Medium": 16,
     "Hard": 5,
-    "Unrated": 0
+    "Unrated": 1
   },
-  "solved": 32,
+  "solved": 33,
   "problems": {
     "0001-two-sum": {
       "difficulty": "Easy",
@@ -263,6 +263,17 @@
           "space": "O(1)"
         }
       }
+    },
+    "0297-capacity-to-ship-packages-within-d-days": {
+      "difficulty": "Unrated",
+      "ratingSource": "Unrated",
+      "topics": [
+        "Array"
+      ],
+      "practice": "https://takeuforward.org/practice/dsa/capacity-to-ship-packages-within-d-days",
+      "files": [
+        "0297-capacity-to-ship-packages-within-d-days.cpp"
+      ]
     },
     "0340-find-the-smallest-divisor": {
       "difficulty": "Hard",
