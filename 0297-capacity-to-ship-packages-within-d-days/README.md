@@ -1,6 +1,6 @@
 <h2><a href="https://takeuforward.org/practice/dsa/capacity-to-ship-packages-within-d-days">297. Capacity to Ship Packages Within D Days</a></h2>
 
-<h3>Unrated</h3>
+<h3>Hard</h3>
 
 <hr>
 
