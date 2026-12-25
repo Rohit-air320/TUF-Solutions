@@ -3,8 +3,8 @@
   "difficultyTotals": {
     "Easy": 11,
     "Medium": 16,
-    "Hard": 5,
-    "Unrated": 1
+    "Hard": 6,
+    "Unrated": 0
   },
   "solved": 33,
   "problems": {
@@ -265,8 +265,8 @@
       }
     },
     "0297-capacity-to-ship-packages-within-d-days": {
-      "difficulty": "Unrated",
-      "ratingSource": "Unrated",
+      "difficulty": "Hard",
+      "ratingSource": "Manual",
       "topics": [
         "Array"
       ],
