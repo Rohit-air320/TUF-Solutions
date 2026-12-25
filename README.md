@@ -7,7 +7,7 @@ My accepted [Take U Forward](https://takeuforward.org/) solutions. Open a number
 
 **33 solved** · **13 topics**
 
-Easy **11** · Medium **16** · Hard **5** · Unrated **1**
+Easy **11** · Medium **16** · Hard **6** · Unrated **0**
 
 ### Array
 
@@ -31,7 +31,7 @@ Easy **11** · Medium **16** · Hard **5** · Unrated **1**
 | [0224-single-element-in-sorted-array](./0224-single-element-in-sorted-array/) | Medium | 1 |
 | [0255-search-insert-position](./0255-search-insert-position/) | Easy | 1 |
 | [0279-first-and-last-occurrence](./0279-first-and-last-occurrence/) | Medium | 2 |
-| [0297-capacity-to-ship-packages-within-d-days](./0297-capacity-to-ship-packages-within-d-days/) | Unrated | 1 |
+| [0297-capacity-to-ship-packages-within-d-days](./0297-capacity-to-ship-packages-within-d-days/) | Hard | 1 |
 | [0340-find-the-smallest-divisor](./0340-find-the-smallest-divisor/) | Hard | 1 |
 | [0354-minimum-days-to-make-m-bouquets](./0354-minimum-days-to-make-m-bouquets/) | Hard | 1 |
 | [0375-rearrange-array-elements-by-sign](./0375-rearrange-array-elements-by-sign/) | Easy | 1 |
